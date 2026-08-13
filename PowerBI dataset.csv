@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Region,City,Category,Product,Salesperson,Quantity,Sales,Profit
+ORD0001,27-11-2025,South,Kochi,Electronics,Mouse,Vishal,7,9240,1563.1
+ORD0002,21-10-2025,South,Kochi,Office Supplies,Stapler,Sneha,5,1900,520.57
+ORD0003,19-06-2025,North,Chandigarh,Electronics,Mouse,Rahul,9,11970,1654.8
+ORD0004,16-11-2025,North,Chandigarh,Furniture,Desk,Sneha,3,30540,4779.28
+ORD0005,14-01-2025,South,Kochi,Office Supplies,Printer Paper,Sneha,2,900,242.8
+ORD0006,04-02-2025,East,Kolkata,Electronics,Monitor,Ananya,7,146300,29552.5
+ORD0007,06-11-2025,East,Ranchi,Electronics,Mouse,Sneha,6,5820,707.64
+ORD0008,28-09-2025,North,Jaipur,Office Supplies,Notebook,Ananya,4,600,119.75
+ORD0009,05-08-2025,North,Lucknow,Furniture,Desk,Ananya,2,26460,4972.85
+ORD0010,10-12-2025,South,Hyderabad,Electronics,Laptop,Aarav,1,79070,6572.87
+ORD0011,18-09-2025,South,Hyderabad,Electronics,Keyboard,Aarav,8,13280,2998.64
+ORD0012,03-03-2025,East,Bhubaneswar,Electronics,Keyboard,Vishal,2,6320,626.2
+ORD0013,11-05-2025,South,Chennai,Furniture,Desk,Vishal,1,20530,3214.7
+ORD0014,11-02-2025,West,Pune,Electronics,Monitor,Diya,9,165780,36825.14
+ORD0015,19-08-2025,South,Chennai,Electronics,Keyboard,Vishal,4,9160,2395.46
+ORD0016,19-06-2025,South,Chennai,Electronics,Laptop,Diya,3,171930,19298.16
+ORD0017,08-05-2025,East,Kolkata,Electronics,Mouse,Rahul,4,6240,1613.11
+ORD0018,26-04-2025,East,Ranchi,Furniture,Desk,Aarav,9,93870,19669.33
+ORD0019,21-06-2025,South,Chennai,Electronics,Mouse,Diya,5,6200,1354.62
+ORD0020,21-02-2025,North,Lucknow,Electronics,Mouse,Aarav,4,5080,775.85
+ORD0021,02-01-2025,North,Lucknow,Furniture,Office Chair,Aarav,8,66640,5822.83
+ORD0022,21-06-2025,South,Bengaluru,Electronics,Mouse,Arjun,3,5070,1095.84
+ORD0023,21-10-2025,South,Bengaluru,Electronics,Mouse,Vishal,8,5600,714.15
+ORD0024,22-11-2025,South,Hyderabad,Accessories,Webcam,Rahul,1,4680,515.47
+ORD0025,28-05-2025,West,Ahmedabad,Furniture,Bookshelf,Rahul,10,65400,11930.18
+ORD0026,31-05-2025,West,Surat,Accessories,Laptop Bag,Rahul,2,4180,1034.73
+ORD0027,02-01-2025,South,Bengaluru,Electronics,Mouse,Aarav,9,7290,1336.46
+ORD0028,27-05-2025,East,Bhubaneswar,Accessories,Headphones,Rahul,7,38290,5659.49
+ORD0029,14-04-2025,West,Ahmedabad,Accessories,Webcam,Aarav,8,47200,11808.76
+ORD0030,13-07-2025,West,Ahmedabad,Furniture,Office Chair,Diya,2,25940,2909.47
+ORD0031,15-05-2025,West,Surat,Accessories,Laptop Bag,Ananya,1,2840,507.73
+ORD0032,07-06-2025,West,Surat,Furniture,Filing Cabinet,Meera,6,60420,8038.31
+ORD0033,11-10-2025,East,Kolkata,Furniture,Filing Cabinet,Aarav,2,22100,3315.35
+ORD0034,17-01-2025,West,Mumbai,Electronics,Laptop,Aarav,4,279920,23754.91
+ORD0035,29-10-2025,East,Bhubaneswar,Accessories,Headphones,Arjun,9,49320,13346.7
+ORD0036,13-09-2025,East,Patna,Accessories,Laptop Bag,,5,9400,1110.91
+ORD0037,24-04-2025,South,Bengaluru,Furniture,Bookshelf,Ananya,3,32730,6350.02
+ORD0038,26-10-2025,West,Pune,Furniture,Bookshelf,Ananya,2,17260,2494.25
+ORD0039,12-11-2025,West,Ahmedabad,Electronics,Keyboard,Arjun,2,4340,1099.82
+ORD0040,20-12-2025,South,Kochi,Office Supplies,Stapler,,3,1140,168.26
+ORD0041,01-11-2025,North,Lucknow,Office Supplies,Pen Set,Meera,6,1440,285.36
+ORD0042,18-04-2025,North,Jaipur,Electronics,Keyboard,Sneha,1,1490,365.9
+ORD0043,24-05-2025,West,Surat,Accessories,Laptop Bag,Sneha,3,7260,1506.35
+ORD0044,12-12-2025,East,Ranchi,Office Supplies,Pen Set,Vishal,3,1020,171.15
+ORD0045,01-01-2025,North,Delhi,Electronics,Keyboard,Diya,5,14000,1282.94
+ORD0046,11-07-2025,South,Hyderabad,Furniture,Filing Cabinet,Arjun,5,37300,7745.5
+ORD0047,12-10-2025,West,Pune,Office Supplies,Pen Set,Aarav,3,510,118.1
+ORD0048,06-08-2025,North,Delhi,Electronics,Monitor,Ananya,4,92480,10641.31
+ORD0049,03-09-2025,West,Mumbai,Furniture,Office Chair,Diya,5,55900,8927.28
+ORD0050,21-11-2025,West,Pune,Electronics,Monitor,Ananya,10,201400,36293.89
+ORD0051,12-06-2025,West,Surat,Electronics,Keyboard,Diya,4,13480,2629.88
+ORD0052,26-11-2025,West,Mumbai,Accessories,USB Hub,Ananya,3,7200,1757.41
+ORD0053,03-12-2025,North,Delhi,Electronics,Keyboard,Vishal,3,6210,1264.67
+ORD0054,10-11-2025,West,Mumbai,Accessories,Webcam,Sneha,3,11100,1513.72
+ORD0055,23-12-2025,West,Mumbai,Accessories,Laptop Bag,Sneha,5,14450,3952.31
+ORD0056,01-06-2025,West,Surat,Furniture,Bookshelf,Ananya,2,15780,2051.45
+ORD0057,13-10-2025,East,Ranchi,Accessories,Headphones,Aarav,7,31920,7370.6
+ORD0058,21-08-2025,East,Bhubaneswar,Furniture,Office Chair,Sneha,3,29640,4678.39
+ORD0059,24-05-2025,East,Kolkata,Electronics,Monitor,Vishal,4,83200,16198.01
+ORD0060,26-02-2025,South,Chennai,Office Supplies,Stapler,Ananya,4,1560,420.01
+ORD0061,09-08-2025,North,Delhi,Furniture,Bookshelf,Vishal,10,119700,20146.24
+ORD0062,23-06-2025,South,Bengaluru,Accessories,Headphones,Vishal,1,4930,494.11
+ORD0063,05-12-2025,West,Pune,Furniture,Bookshelf,Meera,5,49700,9078.46
+ORD0064,19-10-2025,West,Mumbai,Furniture,Filing Cabinet,Sneha,7,55230,15309.77
+ORD0065,06-05-2025,South,Chennai,Furniture,Filing Cabinet,Vishal,10,104700,27355.06
+ORD0066,01-01-2025,South,Kochi,Furniture,Desk,Aarav,8,77840,8056.85
+ORD0067,27-04-2025,West,Surat,Accessories,USB Hub,Meera,9,14490,3676.4
+ORD0068,22-07-2025,East,Ranchi,Accessories,Headphones,Arjun,5,8450,749.35
+ORD0069,01-01-2025,East,Ranchi,Furniture,Filing Cabinet,Vishal,9,59400,7327.69
+ORD0070,24-12-2025,West,Pune,Furniture,Bookshelf,Ananya,10,53200,14368.38
+ORD0071,27-06-2025,South,Hyderabad,Electronics,Monitor,Sneha,10,144500,22780.96
+ORD0072,31-07-2025,South,Kochi,Accessories,Laptop Bag,Arjun,1,2240,304.53
+ORD0073,16-07-2025,West,Surat,Electronics,Monitor,Ananya,6,77940,21040.68
+ORD0074,06-03-2025,West,Pune,Electronics,Monitor,Aarav,5,116300,9917.3
+ORD0075,26-06-2025,South,Chennai,Electronics,Laptop,Rahul,9,697410,191078.4
+ORD0076,16-07-2025,East,Bhubaneswar,Electronics,Keyboard,Aarav,7,12810,3240.22
+ORD0077,25-05-2025,East,Bhubaneswar,Accessories,USB Hub,Rahul,5,10550,2441.44
+ORD0078,15-10-2025,North,Delhi,Electronics,Keyboard,Aarav,4,7320,920.33
+ORD0079,02-11-2025,North,Lucknow,Electronics,Monitor,Rahul,6,110880,25997.33
+ORD0080,30-10-2025,East,Bhubaneswar,Accessories,Webcam,Vishal,9,57420,11368.65
+ORD0081,14-08-2025,South,Kochi,Office Supplies,Notebook,Sneha,7,1540,165.2
+ORD0082,01-12-2025,South,Bengaluru,Office Supplies,Pen Set,Meera,2,460,68.84
+ORD0083,26-11-2025,South,Chennai,Furniture,Office Chair,Aarav,4,62200,10690.27
+ORD0084,12-02-2025,West,Surat,Furniture,Desk,Rahul,2,34140,4975.92
+ORD0085,26-12-2025,North,Lucknow,Furniture,Bookshelf,Sneha,6,35400,7771.49
+ORD0086,04-10-2025,West,Mumbai,Accessories,USB Hub,Rahul,2,3360,673.3
+ORD0087,12-12-2025,North,Chandigarh,Electronics,Monitor,Sneha,1,13150,2457.53
+ORD0088,02-08-2025,East,Kolkata,Furniture,Office Chair,Aarav,10,98900,23724.34
+ORD0089,23-04-2025,North,Jaipur,Electronics,Mouse,Ananya,10,6700,1699.52
+ORD0090,04-08-2025,West,Surat,Electronics,Keyboard,Meera,10,33300,7725.3
+ORD0091,29-12-2025,West,Pune,Electronics,Mouse,Meera,3,2280,590.61
+ORD0092,21-07-2025,South,Kochi,Accessories,Webcam,Sneha,9,41940,9540.55
+ORD0093,25-01-2025,West,Mumbai,Electronics,Monitor,Sneha,9,170640,44043.12
+ORD0094,24-08-2025,West,Ahmedabad,Office Supplies,Notebook,Ananya,6,540,106.58
+ORD0095,31-12-2025,North,Delhi,Electronics,Mouse,Rahul,2,2760,355.68
+ORD0096,16-12-2025,South,Kochi,Electronics,Monitor,Sneha,6,89580,11572.98
+ORD0097,09-02-2025,North,Jaipur,Accessories,Laptop Bag,Vishal,7,22820,2061.26
+ORD0098,04-04-2025,West,Surat,Electronics,Monitor,Meera,4,77960,6319.44
+ORD0099,27-10-2025,North,Lucknow,Accessories,Webcam,Arjun,8,38240,6704.39
+ORD0100,01-01-2025,North,Jaipur,Electronics,Keyboard,Vishal,4,6640,853.12
+ORD0101,10-06-2025,West,Surat,Electronics,Monitor,Rahul,4,56040,8076.96
+ORD0102,25-03-2025,south,Hyderabad,Electronics,Keyboard,Diya,2,4920,710.8
+ORD0104,17-03-2025,North,Delhi,Accessories,Laptop Bag,Aarav,5,10700,2420.06
+ORD0105,27-09-2025,South,Kochi,Office Supplies,Notebook,Arjun,8,720,176.82
+ORD0106,25-08-2025,West,Ahmedabad,Electronics,Laptop,Aarav,10,620700,162358.5
+ORD0107,23-01-2025,West,Pune,Accessories,USB Hub,Aarav,3,6030,1235.07
+ORD0108,14-04-2025,South,Kochi,Electronics,Laptop,Ananya,2,133480,25189.09
+ORD0109,15-01-2025,West,Ahmedabad,Furniture,Bookshelf,Sneha,8,75120,16432.01
+ORD0110,16-10-2025,East,Kolkata,Furniture,Bookshelf,Arjun,6,54060,12459.78
+ORD0111,08-06-2025,North,Jaipur,Office Supplies,Printer Paper,Arjun,1,640,64.37
+ORD0112,20-11-2025,South,Kochi,Electronics,Mouse,Vishal,8,9600,1055.84
+ORD0113,10-03-2025,West,Pune,Electronics,Keyboard,Rahul,4,11200,2500.24
+ORD0114,29-12-2025,East,Bhubaneswar,Accessories,Webcam,Meera,7,21980,3789.38
+ORD0115,22-12-2025,North,Delhi,Electronics,Monitor,Sneha,8,159600,40606.2
+ORD0116,20-02-2025,East,Kolkata,Accessories,Laptop Bag,Diya,1,2700,527.2
+ORD0117,01-07-2025,West,Surat,Accessories,USB Hub,Meera,5,7850,2174.2
+ORD0118,17-05-2025,East,Kolkata,Accessories,USB Hub,Arjun,5,5950,927.37
+ORD0119,21-10-2025,North,Delhi,Electronics,Laptop,Rahul,4,233720,43817.62
+ORD0120,29-06-2025,South,Bengaluru,Furniture,Bookshelf,Aarav,3,24510,3177.61
+ORD0121,18-02-2025,South,Hyderabad,Electronics,Laptop,Diya,6,434520,53888.93
+ORD0122,12-08-2025,North,Chandigarh,Furniture,Filing Cabinet,Aarav,8,74560,13453.53
+ORD0123,24-05-2025,North,Lucknow,Furniture,Filing Cabinet,Meera,1,13180,1150.74
+ORD0124,24-04-2025,West,Pune,Electronics,Keyboard,Aarav,2,4480,837.27
+ORD0125,23-09-2025,South,Chennai,Electronics,Laptop,Ananya,7,455210,122553.04
+ORD0126,17-11-2025,South,Bengaluru,Furniture,Office Chair,Ananya,2,14460,3664.15
+ORD0127,17-08-2025,West,Ahmedabad,Electronics,Keyboard,Vishal,8,18880,1903.51
+ORD0128,29-10-2025,North,Delhi,Furniture,Filing Cabinet,Ananya,8,54400,12210.26
+ORD0129,26-11-2025,East,Ranchi,Accessories,Webcam,Vishal,7,21140,5480.91
+ORD0130,02-01-2025,North,Lucknow,Accessories,Laptop Bag,Diya,4,6480,1351.63
+ORD0131,20-01-2025,East,Kolkata,Electronics,Monitor,Sneha,3,68190,13505.64
+ORD0132,30-12-2025,West,Pune,Office Supplies,Printer Paper,Meera,3,1350,364.08
+ORD0133,14-01-2025,North,Jaipur,Furniture,Bookshelf,Aarav,1,11260,1992.52
+ORD0134,03-06-2025,West,Pune,Office Supplies,Pen Set,Sneha,6,1020,251.93
+ORD0135,22-12-2025,South,Kochi,Office Supplies,Printer Paper,Diya,2,520,96.68
+ORD0136,27-01-2025,South,Bengaluru,Furniture,Office Chair,Meera,7,80360,8141.73
+ORD0137,22-06-2025,East,Bhubaneswar,Office Supplies,Notebook,Diya,9,1620,289.74
+ORD0138,12-07-2025,East,Kolkata,Furniture,Desk,Rahul,2,28980,3282.18
+ORD0139,23-04-2025,North,Chandigarh,Office Supplies,Printer Paper,Sneha,8,3440,575.99
+ORD0140,08-11-2025,West,Surat,Furniture,Desk,Arjun,8,113280,30287.21
+ORD0141,20-07-2025,North,Chandigarh,Furniture,Bookshelf,Arjun,1,9170,1643.94
+ORD0142,11-02-2025,West,Mumbai,Electronics,Mouse,Ananya,9,13230,2923.63
+ORD0143,12-01-2025,South,Chennai,Accessories,Headphones,Diya,3,4530,608.96
+ORD0144,30-10-2025,South,Hyderabad,Accessories,Headphones,Aarav,10,21200,4623.98
+ORD0145,17-07-2025,North,Chandigarh,Accessories,Laptop Bag,Meera,1,2670,565.39
+ORD0146,15-10-2025,East,Bhubaneswar,Furniture,Bookshelf,Vishal,9,88650,23830.17
+ORD0147,27-04-2025,West,Ahmedabad,Accessories,Webcam,Vishal,10,48400,6900.44
+ORD0148,13-04-2025,West,Ahmedabad,Accessories,Webcam,Sneha,2,8220,1882.49
+ORD0149,02-07-2025,North,Lucknow,Furniture,Filing Cabinet,Rahul,2,13920,3577.44
+ORD0150,10-06-2025,South,Chennai,Electronics,Laptop,Diya,6,426900,61367.09
+ORD0151,04-09-2025,East,Bhubaneswar,Accessories,Webcam,Rahul,10,21200,5895.05
+ORD0152,14-11-2025,North,Jaipur,Accessories,USB Hub,Aarav,4,3680,333.18
+ORD0153,25-12-2025,South,Kochi, Furniture ,Filing Cabinet,Vishal,10,138700,13639.74
+ORD0154,26-05-2025,South,Kochi,Electronics,Keyboard,Sneha,8,18160,2496.05
+ORD0155,10-12-2025,North,Delhi,Electronics,Laptop,Aarav,9,761670,77609.24
+ORD0156,29-10-2025,North,Lucknow,Accessories,Headphones,Vishal,6,16020,4428.99
+ORD0157,15-12-2025,West,Pune,Office Supplies,Printer Paper,Sneha,4,2320,293.1
+ORD0158,29-08-2025,West,Mumbai,Accessories,Webcam,Aarav,2,6300,987.95
+ORD0159,20-01-2025,East,Ranchi,Furniture,Office Chair,Rahul,7,88690,22771.79
+ORD0160,15-08-2025,East,Kolkata,Electronics,Keyboard,Ananya,1,2940,325.69
+ORD0161,19-11-2025,North,Chandigarh,Office Supplies,Printer Paper,Aarav,5,2600,255.57
+ORD0162,25-01-2025,South,Kochi,Accessories,Headphones,Ananya,10,53300,12893.44
+ORD0163,31-03-2025,West,Ahmedabad,Electronics,Mouse,Ananya,8,8400,1840.8
+ORD0164,12-08-2025,South,Kochi,Electronics,Laptop,Arjun,1,81830,7553.19
+ORD0165,16-10-2025,South,Chennai,Accessories,Laptop Bag,Arjun,8,21760,4202.87
+ORD0166,11-12-2025,East,Patna,Accessories,Laptop Bag,Arjun,9,28440,4175.04
+ORD0167,06-09-2025,East,Ranchi,Office Supplies,Notebook,Diya,5,550,140.9
+ORD0168,15-09-2025,North,Lucknow,Electronics,Mouse,Sneha,7,7000,785.06
+ORD0169,11-08-2025,East,Kolkata,Electronics,Monitor,Ananya,1,15730,3019.67
+ORD0170,21-08-2025,South,Hyderabad,Furniture,Bookshelf,Diya,3,17700,4110.04
+ORD0171,30-08-2025,East,Patna,Furniture,Bookshelf,Ananya,6,69120,18485.85
+ORD0172,30-04-2025,East,Ranchi,Office Supplies,Notebook,Diya,6,1200,179.01
+ORD0173,07-01-2025,North,Jaipur,Accessories,USB Hub,Sneha,4,9800,2053.24
+ORD0174,14-08-2025,North,Delhi,Electronics,Keyboard,Diya,10,30800,2470.34
+ORD0175,15-10-2025,East,Kolkata,Electronics,Laptop,Rahul,7,419370,102822.88
+ORD0176,02-04-2025,North,Jaipur,Electronics,Keyboard,Ananya,1,1830,498.94
+ORD0177,14-09-2025,West,Ahmedabad,Furniture,Bookshelf,Rahul,3,35250,4753.22
+ORD0178,01-10-2025,South,Bengaluru,Electronics,Laptop,Sneha,1,61010,12832.44
+ORD0179,20-03-2025,East,Ranchi,Furniture,Filing Cabinet,Ananya,1,7480,734.78
+ORD0180,15-02-2025,South,Bengaluru,Office Supplies,Pen Set,Diya,5,1700,446.02
+ORD0181,15-11-2025,South,Bengaluru,Electronics,Laptop,Meera,4,292880,48636
+ORD0182,16-11-2025,West,Mumbai,Electronics,Mouse,Diya,1,1120,92.2
+ORD0183,24-09-2025,South,Chennai,Office Supplies,Stapler,Meera,9,3420,861.92
+ORD0184,10-06-2025,South,Hyderabad,Electronics,Mouse,Sneha,6,10680,2174.78
+ORD0185,18-03-2025,West,Surat,Accessories,Headphones,Meera,1,3830,982.42
+ORD0186,16-04-2025,North,Jaipur,Electronics,Monitor,Diya,10,193800,46534.74
+ORD0187,25-12-2025,North,Delhi,Accessories,Headphones,Aarav,6,28080,5586.67
+ORD0188,07-01-2025,West,Mumbai,Office Supplies,Stapler,Rahul,4,1920,283.95
+ORD0189,28-12-2025,West,Surat,Furniture,Desk,Sneha,3,57570,5074.84
+ORD0190,27-05-2025,South,Bengaluru,Electronics,Keyboard,Diya,9,24300,6180.87
+ORD0191,23-03-2025,East,Ranchi,Office Supplies,Printer Paper,Sneha,7,4270,378.89
+ORD0192,04-02-2025,North,Lucknow,Electronics,Mouse,Rahul,3,3750,361.14
+ORD0193,24-01-2025,North,Jaipur,Electronics,Laptop,Vishal,1,80210,20345.63
+ORD0194,06-04-2025,South,Hyderabad,Office Supplies,Notebook,Rahul,8,2000,377.32
+ORD0195,31-08-2025,West,Pune,Office Supplies,Stapler,Vishal,2,720,171.79
+ORD0196,21-12-2025,West,Pune,Furniture,Bookshelf,Aarav,8,74880,18510.31
+ORD0197,10-02-2025,West,Surat,Accessories,USB Hub,Arjun,2,3760,436.89
+ORD0198,22-11-2025,North,Chandigarh,Furniture,Desk,Vishal,9,141210,30010.55
+ORD0199,13-06-2025,West,Mumbai,Accessories,Webcam,Ananya,5,31450,4561.45
+ORD0200,16-12-2025,East,Patna,Electronics,Monitor,Sneha,10,129600,22000.31
+ORD0201,11-10-2025,North,Delhi, Electronics ,Keyboard,Sneha,9,30420,3449.88
+ORD0202,05-06-2025,North,Delhi,Furniture,Filing Cabinet,Ananya,1,9800,2166.56
+ORD0203,20-01-2025,East,Bhubaneswar,Electronics,Laptop,Arjun,2,112060,11720.82
+ORD0204,25-07-2025,North,Delhi,Electronics,Monitor,Rahul,5,71700,7217.45
+ORD0205,04-07-2025,West,Surat,Accessories,Laptop Bag,Arjun,2,5560,804.12
+ORD0206,06-05-2025,West,Surat,Furniture,Desk,Ananya,6,80700,8709.97
+ORD0207,21-09-2025,South,Hyderabad,Accessories,Laptop Bag,Vishal,2,5500,647.18
+ORD0208,24-04-2025,North,Jaipur,Accessories,Webcam,Diya,1,3280,812.2
+ORD0209,16-10-2025,North,Jaipur,Accessories,Laptop Bag,Sneha,8,23760,5681.07
+ORD0210,11-07-2025,West,Ahmedabad,Office Supplies,Printer Paper,Sneha,9,4950,501.53
+ORD0211,20-11-2025,North,Delhi,Accessories,Headphones,Vishal,9,48780,4785.14
+ORD0212,06-10-2025,West,Pune,Electronics,Monitor,Aarav,2,35400,8228.98
+ORD0213,17-03-2025,South,Chennai,Furniture,Desk,Aarav,9,144720,21082.27
+ORD0214,18-10-2025,West,Ahmedabad,Office Supplies,Stapler,Aarav,1,340,43.35
+ORD0215,03-01-2025,North,Jaipur,Furniture,Filing Cabinet,Aarav,10,113500,26317.12
+ORD0216,31-10-2025,South,Hyderabad,Furniture,Desk,Arjun,10,208900,21262.61
+ORD0217,21-01-2025,West,Surat,Furniture,Bookshelf,Sneha,6,62100,14244.2
+ORD0218,28-09-2025,North,Lucknow,Accessories,Headphones,Rahul,9,49860,10517.4
+ORD0219,27-01-2025,North,Delhi,Furniture,Desk,Sneha,4,44640,5863.7
+ORD0220,12-05-2025,East,Ranchi,Furniture,Filing Cabinet,Arjun,2,13440,2150.15
+ORD0221,08-11-2025,East,Bhubaneswar,Electronics,Keyboard,Vishal,7,22260,4118.83
+ORD0222,21-06-2025,West,Mumbai,Electronics,Mouse,Aarav,6,6660,1606.38
+ORD0223,26-01-2025,North,Jaipur,Electronics,Laptop,Sneha,6,438300,80224.26
+ORD0224,03-06-2025,North,Jaipur,Electronics,Laptop,Aarav,8,641600,150127.3
+ORD0225,13-06-2025,South,Hyderabad,Electronics,Keyboard,Diya,7,22120,4722.84
+ORD0226,30-05-2025,North,Lucknow,Furniture,Bookshelf,Arjun,2,13300,2321.89
+ORD0227,11-09-2025,North,Lucknow,Electronics,Keyboard,Arjun,10,24600,3231.87
+ORD0228,29-08-2025,North,Chandigarh,Electronics,Laptop,Vishal,10,752800,124693.73
+ORD0229,19-04-2025,North,Chandigarh,Electronics,Keyboard,Vishal,6,15540,3040.83
+ORD0230,15-07-2025,North,Chandigarh,Office Supplies,Stapler,Meera,8,1760,269.97
+ORD0231,19-02-2025,South,Hyderabad,Electronics,Laptop,Ananya,5,285500,38322.52
+ORD0232,12-04-2025,West,Surat,Electronics,Keyboard,Diya,2,3280,914.56
+ORD0233,14-10-2025,West,Pune,Furniture,Filing Cabinet,Arjun,10,64800,17594.82
+ORD0234,16-05-2025,West,Ahmedabad,Furniture,Desk,Aarav,7,101430,23453.93
+ORD0235,26-12-2025,West,Surat,Furniture,Bookshelf,Sneha,8,62400,5241.93
+ORD0236,15-10-2025,West,Mumbai,Accessories,Headphones,Vishal,6,11520,1126.94
+ORD0237,25-08-2025,North,Chandigarh,Furniture,Filing Cabinet,Diya,4,46680,6564.41
+ORD0238,03-06-2025,South,Kochi,Electronics,Laptop,Vishal,3,214830,34243.11
+ORD0239,12-01-2025,West,Ahmedabad,Electronics,Monitor,Sneha,6,110760,21411.58
+ORD0240,14-05-2025,East,Bhubaneswar,Furniture,Office Chair,Meera,8,83440,15561.25
+ORD0241,25-07-2025,North,Lucknow, Electronics ,Laptop,Diya,3,194040,22257.34
+ORD0242,27-09-2025,East,Ranchi,Accessories,Webcam,Vishal,6,15960,2278.22
+ORD0243,21-05-2025,North,Chandigarh,Office Supplies,Printer Paper,Aarav,3,1170,186.89
+ORD0244,15-10-2025,South,Hyderabad,Furniture,Filing Cabinet,Sneha,4,28320,2718.52
+ORD0245,11-09-2025,North,Chandigarh,Electronics,Monitor,Rahul,6,140340,11236.53
+ORD0246,24-09-2025,West,Ahmedabad,Electronics,Keyboard,Diya,2,5000,859.8
+ORD0247,05-06-2025,West,Ahmedabad,Office Supplies,Printer Paper,Aarav,9,3960,429.46
+ORD0248,30-09-2025,South,Chennai,Electronics,Mouse,Ananya,4,2680,553.79
+ORD0249,26-04-2025,North,Chandigarh,Electronics,Mouse,Vishal,6,8340,1377.91
+ORD0250,27-03-2025,South,Hyderabad,Electronics,Keyboard,Arjun,6,14460,3550.04
+ORD0251,10-11-2025,East,Patna,Furniture,Bookshelf,Diya,6,47580,6278.78
+ORD0252,22-06-2025,North,Delhi,Electronics,Laptop,Arjun,5,400150,47926.47
+ORD0253,27-04-2025,North,Delhi,Electronics,Mouse,Vishal,5,6900,1717.21
+ORD0254,11-02-2025,South,Hyderabad,Accessories,Laptop Bag,Arjun,8,23200,5617.58
+ORD0255,01-03-2025,West,Mumbai,Electronics,Mouse,Diya,9,13860,3722.33
+ORD0256,04-09-2025,North,Delhi,Accessories,Webcam,Rahul,8,26160,4507.25
+ORD0257,10-03-2025,West,Ahmedabad,Furniture,Office Chair,Rahul,7,87710,16110.71
+ORD0258,19-04-2025,West,Mumbai,Furniture,Filing Cabinet,Aarav,9,56970,13059.89
+ORD0259,16-08-2025,East,Patna,Electronics,Laptop,Meera,8,562080,84677.51
+ORD0260,18-12-2025,South,Chennai,Accessories,USB Hub,Meera,10,11100,1106.44
+ORD0261,26-12-2025,North,Jaipur,Electronics,Mouse,Ananya,1,1220,169.69
+ORD0262,05-08-2025,West,Pune,Office Supplies,Pen Set,Aarav,4,560,131.56
+ORD0263,30-06-2025,South,Bengaluru,Accessories,Webcam,Arjun,8,47920,4925.76
+ORD0264,02-07-2025,East,Ranchi,Accessories,Laptop Bag,Ananya,10,15600,2303.39
+ORD0265,01-08-2025,North,Chandigarh,Furniture,Filing Cabinet,Meera,2,18220,4894.17
+ORD0266,08-02-2025,West,Ahmedabad,Accessories,Laptop Bag,Vishal,10,34800,8462.99
+ORD0267,26-12-2025,East,Kolkata,Furniture,Office Chair,Meera,5,69000,19021.88
+ORD0268,14-12-2025,West,Ahmedabad,Office Supplies,Pen Set,Meera,6,1200,332.32
+ORD0269,29-03-2025,North,Jaipur,Electronics,Laptop,Rahul,2,153560,18842.16
+ORD0270,23-01-2025,South,Bengaluru,Furniture,Office Chair,Rahul,3,41070,5729.66
+ORD0271,13-03-2025,West,Ahmedabad,Furniture,Office Chair,Ananya,8,110800,19092.11
+ORD0272,10-01-2025,North,Delhi,Accessories,Laptop Bag,Aarav,10,14300,3024.62
+ORD0273,22-08-2025,West,Pune,Office Supplies,Pen Set,Meera,9,2790,532.46
+ORD0274,16-03-2025,West,Pune,Accessories,Webcam,Sneha,2,6020,1395.05
+ORD0275,12-05-2025,West,Ahmedabad,Electronics,Mouse,Arjun,10,12000,1843.94
+ORD0276,21-07-2025,West,Surat,Electronics,Monitor,Vishal,5,85450,6868.13
+ORD0277,14-01-2025,West,Surat,Electronics,Laptop,Arjun,7,404530,103095.48
+ORD0278,07-06-2025,West,Mumbai,Furniture,Bookshelf,Diya,8,79360,15927.36
+ORD0279,17-03-2025,East,Patna,Electronics,Keyboard,Arjun,3,7050,646.56
+ORD0280,02-07-2025,West,Pune,Electronics,Mouse,Aarav,4,4880,509.84
+ORD0281,10-06-2025,North,Lucknow,Electronics,Keyboard,Arjun,9,27360,7294.8
+ORD0282,16-03-2025,South,Hyderabad,Furniture,Bookshelf,Sneha,6,34980,9732.32
+ORD0283,17-04-2025,West,Pune,Furniture,Office Chair,Arjun,10,120900,17760.48
+ORD0284,04-02-2025,North,Jaipur,Furniture,Desk,Diya,3,47220,12661.37
+ORD0285,18-09-2025,South,Chennai,Furniture,Filing Cabinet,Ananya,1,7490,1251.1
+ORD0286,10-04-2025,West,Pune,Electronics,Keyboard,Aarav,3,9840,1646.92
+ORD0287,01-08-2025,West,Pune,Electronics,Mouse,Sneha,4,3040,642.63
+ORD0288,30-04-2025,North,Chandigarh,Electronics,Monitor,Meera,3,46200,6242.66
+ORD0289,16-08-2025,East,Ranchi,Office Supplies,Notebook,Arjun,6,1320,122.86
+ORD0290,07-01-2025,North,Chandigarh,Office Supplies,Pen Set,Rahul,4,560,80.1
+ORD0291,03-06-2025,North,Lucknow,Electronics,Mouse,Vishal,8,10080,1935.7
+ORD0292,06-08-2025,South,Hyderabad,Office Supplies,Printer Paper,Vishal,2,1380,150.41
+ORD0293,27-06-2025,North,Delhi,Furniture,Office Chair,Aarav,9,139680,16287.12
+ORD0294,02-03-2025,West,Ahmedabad,Electronics,Keyboard,Arjun,1,2770,511.56
+ORD0295,17-07-2025,East,Bhubaneswar,Furniture,Bookshelf,Meera,1,9950,2015.67
+ORD0296,24-05-2025,East,Bhubaneswar,Electronics,Monitor,Diya,9,185670,39697.08
+ORD0297,18-05-2025,South,Kochi,Office Supplies,Stapler,Rahul,8,1360,139.25
+ORD0299,17-06-2025,West,Pune,Electronics,Mouse,Meera,6,9900,1112.01
+ORD0300,11-02-2025,East,Bhubaneswar,Furniture,Desk,Aarav,3,29550,7737.49
+ORD0301,03-11-2025,South,Bengaluru,Furniture,Bookshelf,Arjun,2,21500,2121.65
+ORD0302,13-03-2025,North,Chandigarh,Furniture,Filing Cabinet,Arjun,9,79650,15573.06
+ORD0303,25-09-2025,West,Ahmedabad,Electronics,Monitor,Meera,10,189300,32090.25
+ORD0304,09-05-2025,North,Chandigarh,Accessories,USB Hub,Sneha,8,18640,3381.49
+ORD0305,03-09-2025,North,Chandigarh,Accessories,Laptop Bag,Meera,5,15450,2596.6
+ORD0306,21-01-2025,East,Kolkata,Accessories,Webcam,Vishal,1,3600,588.79
+ORD0307,25-01-2025,West,Pune,Electronics,Monitor,Arjun,7,173180,18351.07
+ORD0308,22-09-2025,North,Chandigarh,Office Supplies,Notebook,Sneha,5,600,164.81
+ORD0309,01-08-2025,East,Bhubaneswar,Electronics,Mouse,Sneha,2,1960,478.88
+ORD0310,09-07-2025,South,Bengaluru,Accessories,Laptop Bag,Diya,5,12050,1236.19
+ORD0311,06-10-2025,West,Ahmedabad,Electronics,Laptop,Aarav,2,154380,35471.16
+ORD0312,29-09-2025,West,Pune,Office Supplies,Stapler,Arjun,3,930,80.19
+ORD0313,01-01-2025,North,Lucknow,Office Supplies,Stapler,Sneha,6,2340,587.69
+ORD0314,10-07-2025,East,Patna,Electronics,Keyboard,Vishal,9,25200,3102.27
+ORD0315,21-12-2025,North,Delhi,Electronics,Monitor,Vishal,4,87480,22240.99
+ORD0316,15-02-2025,North,Lucknow,Electronics,Laptop,Diya,7,568610,64717.04
+ORD0317,10-12-2025,South,Hyderabad,Furniture,Desk,Ananya,4,55800,4664.88
+ORD0318,20-07-2025,North,Jaipur,Electronics,Mouse,Rahul,3,4350,1066.65
+ORD0319,30-04-2025,East,Kolkata,Accessories,USB Hub,Rahul,7,12250,2285.06
+ORD0320,22-05-2025,West,Mumbai,Electronics,Laptop,Aarav,1,62260,10817.9
+ORD0321,21-09-2025,West,Ahmedabad,Electronics,Monitor,Sneha,4,86640,8048.7
+ORD0322,07-06-2025,East,Kolkata,Furniture,Office Chair,Meera,7,111300,20731.11
+ORD0323,23-12-2025,South,Chennai,Accessories,Webcam,Sneha,5,24350,2257.93
+ORD0324,04-08-2025,West,Mumbai,Office Supplies,Printer Paper,Diya,4,2640,669.8
+ORD0325,15-01-2025,East,Ranchi,Furniture,Bookshelf,Vishal,6,33480,5588.45
+ORD0326,06-06-2025,West,Pune,Electronics,Monitor,Aarav,3,59670,10087.17
+ORD0327,11-06-2025,West,Ahmedabad,Furniture,Filing Cabinet,Diya,3,23610,4968.6
+ORD0328,02-03-2025,South,Kochi,Furniture,Bookshelf,Aarav,6,47100,6164.37
+ORD0329,29-08-2025,South,Bengaluru,Accessories,USB Hub,Arjun,1,1270,216.02
+ORD0330,18-02-2025,West,Pune,Office Supplies,Printer Paper,Meera,1,460,84.32
+ORD0331,11-07-2025,North,Jaipur,Accessories,Laptop Bag,Arjun,10,14500,2502.27
+ORD0332,10-12-2025,South,Chennai,Electronics,Laptop,Aarav,5,334550,45804.06
+ORD0333,15-02-2025,South,Chennai,Furniture,Office Chair,Vishal,3,21810,3710.3
+ORD0334,28-08-2025,North,Chandigarh,Furniture,Filing Cabinet,Arjun,5,65300,8595.74
+ORD0335,07-06-2025,South,Bengaluru,Accessories,Webcam,Vishal,9,50490,10465.58
+ORD0336,07-05-2025,South,Chennai,Electronics,Mouse,Aarav,2,2840,605.09
+ORD0337,31-08-2025,West,Mumbai,Electronics,Mouse,Diya,1,1260,118.69
+ORD0338,23-09-2025,South,Chennai,Furniture,Office Chair,Arjun,2,26220,6754.48
+ORD0339,27-04-2025,South,Chennai,Accessories,Headphones,Rahul,3,6570,1476.9
+ORD0340,23-08-2025,East,Bhubaneswar,Accessories,Webcam,Sneha,1,2710,593.43
+ORD0341,06-10-2025,South,Kochi,Furniture,Office Chair,Aarav,1,8110,999.24
+ORD0342,14-03-2025,East,Bhubaneswar,Accessories,Webcam,Vishal,4,25040,5373.42
+ORD0343,01-12-2025,South,Bengaluru,Furniture,Filing Cabinet,Sneha,3,37170,6319.82
+ORD0344,16-06-2025,West,Ahmedabad,Electronics,Mouse,Sneha,9,5490,469.31
+ORD0345,02-10-2025,South,Hyderabad,Furniture,Filing Cabinet,Sneha,1,6360,948.76
+ORD0346,21-11-2025,North,Chandigarh,Furniture,Bookshelf,Ananya,1,7380,739.86
+ORD0347,21-11-2025,South,Hyderabad,Electronics,Mouse,Diya,4,5080,576.44
+ORD0348,29-12-2025,North,Chandigarh,Furniture,Bookshelf,Meera,10,59500,5224.05
+ORD0349,02-05-2025,South,Bengaluru,Furniture,Desk,Arjun,5,94150,12978.48
+ORD0350,12-10-2025,North,Jaipur,Furniture,Bookshelf,Aarav,4,44880,12520.25
+ORD0351,01-11-2025,South,Chennai,Electronics,Laptop,Arjun,6,399420,75203.41
+ORD0352,19-04-2025,South,Kochi,Office Supplies,Pen Set,Ananya,3,1050,147.49
+ORD0353,02-04-2025,North,Delhi,Furniture,Bookshelf,Aarav,7,48230,9113.81
+ORD0354,09-04-2025,West,Mumbai,Furniture,Bookshelf,Aarav,4,42880,6876.05
+ORD0355,11-10-2025,East,Ranchi,Electronics,Mouse,Ananya,5,6700,1515.3
+ORD0356,22-06-2025,East,Kolkata,Furniture,Bookshelf,Meera,5,29650,5924.79
+ORD0357,15-02-2025,South,Bengaluru,Electronics,Keyboard,Sneha,5,12300,2937.76
+ORD0358,02-07-2025,North,Jaipur,Electronics,Keyboard,Vishal,4,9520,2405.79
+ORD0359,28-06-2025,South,Bengaluru,Furniture,Desk,Aarav,9,170100,25932.36
+ORD0360,17-02-2025,East,Patna,Furniture,Bookshelf,Rahul,4,36840,8890.15
+ORD0361,04-03-2025,East,Ranchi,Accessories,Headphones,Rahul,1,4380,1132.75
+ORD0362,22-01-2025,East,Patna,Electronics,Keyboard,Ananya,7,18480,1549.05
+ORD0363,18-06-2025,West,Ahmedabad,Accessories,Webcam,Diya,5,13350,2025.77
+ORD0364,23-04-2025,South,Hyderabad,Furniture,Desk,Diya,3,27360,3286.76
+ORD0365,21-05-2025,North,Jaipur,Electronics,Laptop,Arjun,5,326250,74416.07
+ORD0366,14-04-2025,West,Mumbai,Accessories,Headphones,Vishal,4,19800,4356.14
+ORD0367,16-09-2025,South,Bengaluru,Electronics,Mouse,Ananya,6,8520,1203.26
+ORD0368,07-03-2025,West,Mumbai,Accessories,Webcam,Ananya,3,6090,1123.7
+ORD0369,03-07-2025,North,Lucknow,Accessories,Laptop Bag,Arjun,2,5660,535.32
+ORD0370,28-04-2025,South,Hyderabad,Accessories,USB Hub,Rahul,8,17360,2795.32
+ORD0371,22-02-2025,South,Kochi,Accessories,Headphones,Rahul,5,21900,1899.47
+ORD0372,23-02-2025,South,Kochi,Electronics,Laptop,Ananya,10,765900,151014.77
+ORD0373,22-01-2025,North,Chandigarh,Furniture,Desk,Vishal,4,73120,10283.51
+ORD0374,04-12-2025,West,Surat,Electronics,Keyboard,Diya,7,20020,2236.73
+ORD0375,15-12-2025,East,Patna,Electronics,Mouse,Diya,9,9720,777.86
+ORD0376,21-11-2025,North,Chandigarh,Furniture,Office Chair,Meera,2,15120,2621.71
+ORD0377,10-04-2025,East,Ranchi,Electronics,Keyboard,Diya,3,9300,1794.87
+ORD0378,05-07-2025,East,Patna,Furniture,Office Chair,Arjun,8,83200,22698.26
+ORD0379,01-08-2025,North,Delhi,Furniture,Bookshelf,Vishal,7,76370,6176.24
+ORD0380,04-04-2025,West,Mumbai,Electronics,Mouse,Aarav,1,1510,324.98
+ORD0381,25-12-2025,South,Hyderabad,Office Supplies,Stapler,Ananya,1,500,76.01
+ORD0382,13-01-2025,South,Kochi,Furniture,Filing Cabinet,Sneha,3,23010,3542.68
+ORD0383,10-04-2025,South,Kochi,Furniture,Desk,Meera,9,105840,26878.35
+ORD0384,28-01-2025,West,Mumbai,Electronics,Laptop,Rahul,7,413700,43498.43
+ORD0385,23-08-2025,East,Ranchi,Furniture,Filing Cabinet,Sneha,1,9750,2515.92
+ORD0386,14-06-2025,South,Kochi,Accessories,Webcam,Arjun,5,22900,4983.24
+ORD0387,12-04-2025,East,Bhubaneswar,Electronics,Mouse,Vishal,3,5220,932.15
+ORD0388,18-08-2025,South,Bengaluru,Electronics,Laptop,Diya,4,275680,24351.19
+ORD0389,30-06-2025,West,Ahmedabad,Office Supplies,Pen Set,Meera,10,1700,427.42
+ORD0390,02-06-2025,North,Lucknow,Accessories,Webcam,Arjun,7,20370,1701.11
+ORD0391,16-08-2025,West,Pune,Electronics,Laptop,Vishal,5,330750,69223.25
+ORD0392,02-08-2025,East,Kolkata,Furniture,Filing Cabinet,Arjun,9,110430,15264.61
+ORD0393,04-05-2025,North,Chandigarh,Electronics,Laptop,Vishal,2,166240,29393.79
+ORD0394,27-11-2025,South,Bengaluru,Furniture,Filing Cabinet,Sneha,5,67700,12602.18
+ORD0395,25-01-2025,East,Ranchi,Office Supplies,Printer Paper,Diya,7,2450,264.99
+ORD0396,17-11-2025,West,Mumbai,Electronics,Laptop,Vishal,8,634640,165821.4
+ORD0397,29-08-2025,South,Hyderabad,Electronics,Monitor,Diya,9,162990,35531.81
+ORD0398,14-08-2025,East,,Office Supplies,Pen Set,Rahul,1,110,29.87
+ORD0399,29-07-2025,North,Delhi,Accessories,Webcam,Meera,6,14280,3794.65
+ORD0400,23-08-2025,South,Bengaluru,Furniture,Desk,Sneha,6,97740,16528.65
+ORD0401,21-12-2025,West,Mumbai,Accessories,Headphones,Sneha,6,23220,2363.3
+ORD0402,07-11-2025,South,Hyderabad,Office Supplies,Notebook,Rahul,5,850,142.29
+ORD0403,02-09-2025,North,Jaipur,Accessories,Laptop Bag,Rahul,2,6220,1366.3
+ORD0404,08-02-2025,East,Bhubaneswar,Office Supplies,Printer Paper,Aarav,4,2520,326.26
+ORD0405,11-04-2025,West,Surat,Furniture,Desk,Sneha,9,181080,44741.53
+ORD0406,24-02-2025,South,Hyderabad,Electronics,Keyboard,Diya,10,13100,1890.78
+ORD0407,10-01-2025,West,Ahmedabad,Electronics,Keyboard,Arjun,3,3810,986.52
+ORD0408,23-11-2025,East,Bhubaneswar,Furniture,Bookshelf,Arjun,1,11680,1039.31
+ORD0409,25-07-2025,South,Hyderabad,Electronics,Monitor,Diya,1,23940,4042.82
+ORD0410,14-09-2025,West,Mumbai,Electronics,Mouse,Diya,2,2580,545.22
+ORD0411,12-07-2025,North,Delhi,Accessories,USB Hub,Diya,9,14940,1311.52
+ORD0412,29-05-2025,North,Jaipur,Office Supplies,Printer Paper,Ananya,5,3400,761.03
+ORD0413,13-05-2025,South,Bengaluru,Accessories,Headphones,Ananya,7,21630,5824.77
+ORD0414,10-02-2025,South,Hyderabad,Accessories,Laptop Bag,Ananya,4,9360,1131.55
+ORD0415,14-07-2025,South,Hyderabad,Accessories,Laptop Bag,Rahul,4,10640,1479.47
+ORD0416,19-11-2025,North,Lucknow,Accessories,Headphones,Sneha,8,38160,5743.86
+ORD0417,14-11-2025,South,Kochi,Furniture,Filing Cabinet,Arjun,5,41600,6587.98
+ORD0418,13-04-2025,South,Kochi,Furniture,Desk,Vishal,9,123390,33884.82
+ORD0419,27-08-2025,South,Kochi,Furniture,Filing Cabinet,Meera,4,24040,6571.79
+ORD0420,25-07-2025,South,Kochi,Furniture,Desk,Rahul,5,103250,22975.63
+ORD0421,29-05-2025,North,Chandigarh,Accessories,Webcam,Meera,8,32240,7495.69
+ORD0422,19-05-2025,North,Chandigarh,Electronics,Keyboard,Aarav,2,5860,1383.7
+ORD0423,12-04-2025,West,Pune,Electronics,Mouse,Arjun,9,15660,1659.78
+ORD0424,06-04-2025,West,Ahmedabad,Furniture,Filing Cabinet,Vishal,8,110240,12325.38
+ORD0425,18-06-2025,North,Jaipur,Accessories,USB Hub,Rahul,9,9090,1225.46
+ORD0426,17-03-2025,North,Delhi,Electronics,Mouse,Aarav,3,5310,551.04
+ORD0427,18-12-2025,West,Mumbai,Accessories,Headphones,Ananya,10,29000,3265.6
+ORD0428,27-09-2025,West,Pune,Electronics,Keyboard,Aarav,8,25040,5997.32
+ORD0429,17-06-2025,East,Patna,Electronics,Keyboard,Aarav,6,14100,2668.93
+ORD0430,12-02-2025,North,Delhi,Electronics,Mouse,Ananya,3,4920,1330.83
+ORD0431,24-11-2025,East,Ranchi,Office Supplies,Stapler,Aarav,8,2000,486.56
+ORD0432,24-11-2025,South,Hyderabad,Accessories,Webcam,Sneha,3,18480,3799.46
+ORD0433,26-02-2025,North,Delhi,Electronics,Laptop,Arjun,1,64200,17141.33
+ORD0434,02-08-2025,East,Kolkata,Electronics,Keyboard,Rahul,2,4040,672.88
+ORD0435,03-08-2025,South,Bengaluru,Electronics,Keyboard,Vishal,4,13480,2888.71
+ORD0436,27-12-2025,North,Lucknow,Office Supplies,Printer Paper,Diya,8,2400,324.63
+ORD0437,14-11-2025,East,Bhubaneswar,Furniture,Desk,Sneha,6,67980,12886.08
+ORD0438,23-09-2025,West,Pune,Office Supplies,Printer Paper,Rahul,1,340,54.24
+ORD0439,22-10-2025,South,Chennai,Electronics,Mouse,Rahul,6,7560,2069.23
+ORD0440,18-11-2025,North,Lucknow,Accessories,USB Hub,Sneha,4,6120,1222.83
+ORD0441,17-02-2025,South,Bengaluru,Office Supplies,Notebook,Ananya,10,1200,204.16
+ORD0442,23-09-2025,West,Ahmedabad,Electronics,Mouse,Diya,4,2400,646.43
+ORD0443,25-01-2025,West,Ahmedabad,Office Supplies,Stapler,Diya,8,1200,237.02
+ORD0444,18-05-2025,North,Delhi,Electronics,Mouse,Aarav,9,15480,2632.39
+ORD0445,10-10-2025,South,Kochi,Office Supplies,Stapler,Diya,6,2340,234.89
+ORD0446,05-09-2025,South,Chennai,Accessories,Headphones,Aarav,4,22480,3751.48
+ORD0447,31-05-2025,North,Lucknow,Office Supplies,Notebook,Arjun,8,1600,337.28
+ORD0448,23-10-2025,North,Chandigarh,Electronics,Keyboard,Diya,5,10100,963.83
+ORD0449,18-05-2025,South,Bengaluru,Office Supplies,Notebook,Vishal,2,360,55.6
+ORD0450,24-12-2025,East,Patna,Accessories,USB Hub,Diya,8,10240,1229.38
+ORD0451,17-04-2025,West,Surat,Accessories,Laptop Bag,Arjun,10,13600,2250.79
+ORD0452,07-12-2025,South,Kochi,Accessories,Headphones,Rahul,9,49770,4330.07
+ORD0453,17-04-2025,South,Bengaluru,Electronics,Mouse,Sneha,8,12800,2156.92
+ORD0454,02-08-2025,East,Ranchi,Furniture,Bookshelf,Sneha,10,70500,5948.98
+ORD0455,30-08-2025,South,Kochi,Furniture,Filing Cabinet,Meera,1,13420,3125.36
+ORD0456,30-08-2025,South,Bengaluru,Electronics,Mouse,Arjun,1,1220,142.9
+ORD0457,10-10-2025,East,Kolkata,Accessories,USB Hub,Sneha,5,4950,403.88
+ORD0458,07-11-2025,South,Chennai,Electronics,Laptop,Arjun,4,262440,66798.11
+ORD0459,02-12-2025,North,Lucknow,Accessories,Laptop Bag,Vishal,1,2650,479.99
+ORD0460,28-04-2025,East,Kolkata,Accessories,Webcam,Aarav,3,14310,2143.32
+ORD0461,12-10-2025,West,Ahmedabad,Accessories,USB Hub,Aarav,9,14310,1182.72
+ORD0462,14-04-2025,South,Chennai,Electronics,Monitor,Vishal,7,119000,19744.68
+ORD0463,06-05-2025,East,Kolkata,Office Supplies,Notebook,Aarav,6,780,75.43
+ORD0464,22-08-2025,North,Jaipur,Accessories,Webcam,Aarav,3,11310,1407.78
+ORD0465,01-06-2025,West,Pune,Electronics,Keyboard,Meera,3,6300,926.95
+ORD0466,24-06-2025,West,Mumbai,Furniture,Office Chair,Ananya,3,32580,7030.62
+ORD0467,27-08-2025,West,Mumbai,Furniture,Bookshelf,Ananya,1,8830,1821.49
+ORD0468,26-09-2025,North,Delhi,Furniture,Office Chair,Vishal,8,80240,17525.6
+ORD0469,17-01-2025,South,Kochi,Office Supplies,Notebook,Meera,5,850,200
+ORD0470,06-11-2025,East,Patna,Furniture,Bookshelf,Aarav,10,112000,14633.3
+ORD0471,28-04-2025,West,Surat,Office Supplies,Printer Paper,Rahul,9,5580,987.77
+ORD0472,30-01-2025,West,Pune,Furniture,Bookshelf,Meera,3,32940,2723.27
+ORD0473,27-08-2025,West,Pune,Accessories,Laptop Bag,Sneha,8,13440,3433.52
+ORD0474,01-12-2025,South,Hyderabad,Accessories,Laptop Bag,Arjun,2,5380,834.4
+ORD0475,09-02-2025,North,Delhi,Furniture,Office Chair,Ananya,3,33060,4962.44
+ORD0476,13-12-2025,North,Jaipur,Furniture,Filing Cabinet,Ananya,10,117800,17668.7
+ORD0477,17-02-2025,South,Bengaluru,Office Supplies,Printer Paper,Vishal,2,840,197.03
+ORD0478,28-07-2025,North,Chandigarh,Furniture,Desk,Sneha,7,134190,28917.23
+ORD0479,03-08-2025,North,Lucknow,Office Supplies,Printer Paper,Meera,9,3780,564.7
+ORD0480,28-11-2025,West,Mumbai,Office Supplies,Stapler,Diya,5,2250,464.58
+ORD0481,04-04-2025,South,Kochi,Office Supplies,Stapler,Rahul,9,1980,254.03
+ORD0482,12-12-2025,East,Bhubaneswar,Furniture,Bookshelf,Sneha,10,89100,19533.5
+ORD0483,10-08-2025,South,Bengaluru,Office Supplies,Stapler,Meera,9,3060,406.41
+ORD0484,26-07-2025,North,Jaipur,Electronics,Mouse,Diya,4,4640,1135.66
+ORD0485,28-01-2025,West,Ahmedabad,Accessories,Laptop Bag,Aarav,5,7000,1606.97
+ORD0486,30-04-2025,North,Delhi,Electronics,Monitor,Sneha,3,52200,12781.97
+ORD0487,14-04-2025,East,Ranchi,Electronics,Mouse,Arjun,8,6720,974.79
+ORD0488,20-05-2025,West,Pune,Accessories,USB Hub,Sneha,6,13080,1294.71
+ORD0489,10-09-2025,South,Chennai,Accessories,Headphones,Ananya,3,16080,3123.26
+ORD0490,31-10-2025,South,Chennai,Electronics,Keyboard,Vishal,6,18900,3652.16
+ORD0491,02-07-2025,South,Bengaluru,Electronics,Monitor,Ananya,1,23920,5560.46
+ORD0492,25-01-2025,East,Patna,Electronics,Keyboard,Rahul,5,13200,2118.16
+ORD0493,09-12-2025,North,Delhi,Office Supplies,Pen Set,Rahul,9,2700,339.59
+ORD0494,19-02-2025,East,Bhubaneswar,Furniture,Filing Cabinet,Sneha,5,51100,14263.35
+ORD0495,29-07-2025,West,Mumbai,Furniture,Desk,Meera,2,33420,5096.09
+ORD0496,05-12-2025,North,Lucknow,Electronics,Laptop,Diya,9,509670,106891.96
+ORD0497,28-07-2025,West,Ahmedabad,Furniture,Bookshelf,Vishal,6,38580,6598.51
+ORD0498,25-09-2025,East,Bhubaneswar,Electronics,Monitor,Vishal,7,154910,17704.17
+ORD0499,18-11-2025,South,Hyderabad,Accessories,USB Hub,Arjun,10,18900,3031.13
+ORD0500,30-05-2025,West,Pune,Office Supplies,Notebook,Rahul,8,1440,142.53
+ORD0501,14-11-2025,West,Mumbai,Furniture,Desk,Ananya,4,83600,21417.87
+ORD0502,14-03-2025,West,Surat,Accessories,USB Hub,Ananya,5,9800,2352.14
+ORD0503,05-04-2025,East,Ranchi,Electronics,Laptop,Vishal,7,515760,105111.02
+ORD0504,16-12-2025,West,Pune,Electronics,Keyboard,Diya,1,2200,470.5
+ORD0505,19-02-2025,South,Bengaluru,Furniture,Desk,Sneha,10,144100,18138.32
+ORD0506,23-10-2025,South,Bengaluru,Electronics,Keyboard,Aarav,3,4620,1280.02
+ORD0507,01-03-2025,north,Chandigarh,Electronics,Mouse,Ananya,8,6800,842.8
+ORD0508,04-01-2025,East,Ranchi,Furniture,Office Chair,Meera,4,38880,4747.3
+ORD0509,11-01-2025,North,Chandigarh,Electronics,Mouse,Vishal,7,5530,551.43
+ORD0510,21-12-2025,West,Surat,Electronics,Mouse,Ananya,8,10400,1463.54
+ORD0511,30-06-2025,North,Chandigarh,Furniture,Office Chair,Diya,10,109800,26843.49
+ORD0512,16-04-2025,South,Kochi,Electronics,Laptop,Aarav,3,216690,60316.65
+ORD0513,07-08-2025,South,Chennai,Electronics,Laptop,Diya,9,762120,204312.06
+ORD0514,06-09-2025,South,Kochi,Office Supplies,Pen Set,Vishal,6,1620,401.19
+ORD0515,31-12-2025,East,Bhubaneswar,Electronics,Keyboard,Ananya,9,20160,3684.65
+ORD0516,12-05-2025,East,Kolkata,Furniture,Office Chair,Meera,10,122100,31003.78
+ORD0517,10-08-2025,East,Ranchi,Furniture,Filing Cabinet,Arjun,6,49440,12406.51
+ORD0518,14-11-2025,East,Patna, Electronics ,Monitor,Ananya,6,142440,39026.47
+ORD0519,12-09-2025,North,Jaipur,Electronics,Monitor,Arjun,1,16780,3790.48
+ORD0520,13-01-2025,South,Hyderabad,Office Supplies,Printer Paper,Vishal,5,1800,458.67
+ORD0521,30-09-2025,West,Pune,Office Supplies,Stapler,Aarav,1,280,30.91
+ORD0522,21-04-2025,South,Hyderabad,Accessories,Headphones,Diya,8,46000,5589.38
+ORD0523,13-10-2025,East,Patna,Electronics,Mouse,Diya,7,10570,1875.68
+ORD0524,24-02-2025,East,Ranchi,Furniture,Desk,Ananya,5,98800,22978.77
+ORD0525,09-11-2025,West,Ahmedabad,Office Supplies,Printer Paper,Sneha,5,2300,207.11
+ORD0526,28-09-2025,South,Bengaluru,Accessories,Laptop Bag,Ananya,2,2520,310.21
+ORD0527,09-07-2025,South,Kochi,Electronics,Laptop,Diya,1,60670,12264.69
+ORD0528,25-02-2025,North,Lucknow,Electronics,Laptop,Arjun,10,613200,132131.49
+ORD0529,15-08-2025,South,Bengaluru,Electronics,Laptop,Aarav,6,478860,46693.51
+ORD0530,30-09-2025,South,Hyderabad,Electronics,Keyboard,Sneha,8,15040,4010.28
+ORD0531,02-08-2025,West,Surat,Electronics,Monitor,Sneha,5,100300,25774.19
+ORD0532,07-07-2025,South,Chennai,Electronics,Laptop,Vishal,1,55310,12237.3
+ORD0533,23-10-2025,East,Bhubaneswar,Electronics,Monitor,Ananya,1,13030,1274.31
+ORD0534,03-07-2025,South,Hyderabad,Electronics,Mouse,Aarav,6,6840,631.75
+ORD0535,28-04-2025,West,Surat,Electronics,Laptop,Ananya,2,136800,16125.8
+ORD0536,10-10-2025,West,Pune,Office Supplies,Stapler,Rahul,3,1050,145.8
+ORD0537,17-12-2025,North,Lucknow,Furniture,Office Chair,Vishal,10,129700,28978.11
+ORD0538,07-06-2025,South,Hyderabad,Accessories,USB Hub,Diya,1,1310,220.1
+ORD0539,21-10-2025,East,Kolkata,Furniture,Office Chair,Aarav,5,72000,16342.93
+ORD0540,11-03-2025,West,Pune,Electronics,Mouse,Aarav,9,13320,1503.58
+ORD0541,02-08-2025,East,Ranchi,Electronics,Keyboard,Rahul,2,5420,548.34
+ORD0542,22-07-2025,South,Hyderabad,Accessories,Webcam,Vishal,4,19200,1577.51
+ORD0543,15-12-2025,East,Kolkata,Electronics,Laptop,Meera,8,551360,54272.35
+ORD0544,18-04-2025,North,Lucknow,Furniture,Office Chair,Sneha,3,39900,8448.57
+ORD0545,13-04-2025,North,Jaipur,Office Supplies,Stapler,Meera,6,1500,247.06
+ORD0546,05-10-2025,East,Kolkata,Electronics,Monitor,Aarav,4,50600,4323.77
+ORD0547,28-07-2025,North,Lucknow,Furniture,Office Chair,Vishal,6,73200,18998.97
+ORD0548,21-05-2025,North,Lucknow,Furniture,Filing Cabinet,Diya,1,7270,1058.77
+ORD0549,10-10-2025,North,Delhi,Furniture,Office Chair,Meera,8,116560,28170.35
+ORD0550,05-08-2025,West,Ahmedabad,Electronics,Keyboard,Aarav,5,6200,1653.85
+ORD0551,06-09-2025,West,Ahmedabad,Furniture,Filing Cabinet,Aarav,2,16000,4387.68
+ORD0552,03-12-2025,West,Mumbai,Electronics,Mouse,Vishal,3,2220,521.07
+ORD0553,25-05-2025,West,Surat,Furniture,Filing Cabinet,Arjun,8,108160,15567.51
+ORD0554,27-08-2025,East,Bhubaneswar,Electronics,Mouse,Meera,6,9000,1936.48
+ORD0555,18-12-2025,South,Hyderabad,Electronics,Mouse,Sneha,4,6760,1107.54
+ORD0556,21-09-2025,East,Patna,Electronics,Mouse,Diya,9,10800,1540.19
+ORD0557,26-05-2025,north,Chandigarh,Accessories,Webcam,Meera,3,10740,1055.47
+ORD0558,02-05-2025,North,Delhi,Furniture,Filing Cabinet,Meera,7,66850,16484.27
+ORD0559,06-04-2025,North,Chandigarh,Furniture,Bookshelf,Ananya,10,85000,21151.61
+ORD0560,06-04-2025,South,Bengaluru,Furniture,Filing Cabinet,Rahul,3,39210,9633.8
+ORD0561,22-01-2025,East,Ranchi,Electronics,Keyboard,Rahul,6,12000,2929.02
+ORD0562,17-03-2025,North,Jaipur,Office Supplies,Pen Set,Sneha,10,2400,204.37
+ORD0563,24-06-2025,West,Mumbai,Furniture,Bookshelf,Arjun,7,80990,7543.28
+ORD0564,25-01-2025,South,Hyderabad,Furniture,Desk,Ananya,2,38180,4359.67
+ORD0565,26-04-2025,West,Pune,Electronics,Monitor,Rahul,9,147870,13379.02
+ORD0566,28-07-2025,South,,Electronics,Keyboard,Vishal,6,18660,5130.35
+ORD0567,29-08-2025,North,Chandigarh,Electronics,Laptop,Ananya,6,405540,49775.83
+ORD0568,27-08-2025,North,Lucknow,Electronics,Monitor,Vishal,9,218790,51957.02
+ORD0569,10-10-2025,North,Chandigarh,Furniture,Filing Cabinet,Rahul,2,27580,2547.76
+ORD0570,11-09-2025,West,Surat,Accessories,USB Hub,Arjun,8,13360,1317.82
+ORD0571,19-10-2025,North,Lucknow,Electronics,Mouse,Ananya,8,7280,1937.06
+ORD0572,04-05-2025,South,Kochi,Office Supplies,Printer Paper,Sneha,10,2900,616.42
+ORD0573,21-01-2025,West,Mumbai,Electronics,Mouse,Diya,4,5720,642.2
+ORD0574,12-08-2025,East,Patna,Accessories,Headphones,Diya,6,13020,1944.04
+ORD0575,14-11-2025,West,Mumbai,Accessories,Webcam,Rahul,7,27720,6668.61
+ORD0576,07-02-2025,East,Ranchi,Accessories,Laptop Bag,Rahul,9,17280,2177.26
+ORD0577,09-12-2025,North,Lucknow,Office Supplies,Stapler,Arjun,4,1560,157.74
+ORD0578,16-04-2025,West,Mumbai,Electronics,Mouse,Aarav,2,1840,158.25
+ORD0579,05-12-2025,South,Hyderabad,Accessories,Webcam,Arjun,3,11280,2205.93
+ORD0580,18-12-2025,East,Ranchi,Office Supplies,Stapler,Aarav,2,620,90.56
+ORD0581,04-01-2025,East,Bhubaneswar,Electronics,Keyboard,Arjun,1,2780,294.22
+ORD0582,16-04-2025,West,Ahmedabad,Accessories,USB Hub,Arjun,1,1600,336.67
+ORD0583,14-07-2025,West,Pune,Accessories,Laptop Bag,Rahul,8,10720,1057.57
+ORD0584,25-03-2025,South,Bengaluru,Accessories,Webcam,Meera,2,10040,1958.52
+ORD0585,27-12-2025,South,Kochi,Electronics,Monitor,Ananya,8,168000,24320.34
+ORD0586,10-10-2025,West,Ahmedabad,Electronics,Mouse,Rahul,9,7650,1911.65
+ORD0587,20-07-2025,West,Pune,Electronics,Laptop,Diya,8,662960,69794.63
+ORD0588,13-06-2025,West,Mumbai,Electronics,Mouse,Sneha,2,2360,390.06
+ORD0589,25-12-2025,North,Lucknow,Office Supplies,Printer Paper,Arjun,5,3400,664.28
+ORD0590,30-05-2025,South,Bengaluru, Furniture ,Office Chair,Sneha,2,24820,6538.92
+ORD0591,13-06-2025,North,Chandigarh,Accessories,Webcam,Ananya,4,18520,3724.3
+ORD0592,31-08-2025,West,Pune,Electronics,Mouse,Ananya,5,7550,1603.37
+ORD0593,15-02-2025,West,Ahmedabad,Electronics,Mouse,Vishal,7,6930,1325.82
+ORD0594,09-12-2025,North,Chandigarh,Accessories,Webcam,Rahul,2,13180,1893.34
+ORD0595,20-04-2025,West,Ahmedabad,Electronics,Keyboard,Rahul,3,3600,544.75
+ORD0596,22-11-2025,North,Lucknow,Accessories,Headphones,Arjun,3,17430,4527.57
+ORD0597,31-07-2025,East,Patna,Furniture,Office Chair,Aarav,9,143100,22606.93
+ORD0598,20-01-2025,North,Chandigarh,Electronics,Keyboard,Rahul,6,20700,5272.78
+ORD0599,22-11-2025,West,Mumbai,Electronics,Laptop,Sneha,1,64170,11409.89
+ORD0600,31-07-2025,West,Surat,Electronics,Keyboard,Sneha,5,14500,2837.63
+ORD0601,21-05-2025,West,Mumbai,Accessories,USB Hub,Rahul,6,9900,975.15
+ORD0602,19-07-2025,West,Mumbai,Electronics,Mouse,Ananya,6,7140,903.27
+ORD0603,28-08-2025,East,Ranchi,Electronics,Keyboard,Rahul,9,22950,2230.89
+ORD0604,21-10-2025,North,Chandigarh,Furniture,Bookshelf,Rahul,10,66400,9238.43
+ORD0605,21-12-2025,South,Chennai,Office Supplies,Notebook,Aarav,1,180,36.49
+ORD0606,03-06-2025,East,Patna,Electronics,Keyboard,Aarav,7,14280,2473.81
+ORD0607,26-09-2025,West,Surat,Furniture,Office Chair,Aarav,5,58850,8424.65
+ORD0608,11-01-2025,West,Pune,Electronics,Mouse,Diya,1,1410,303.46
+ORD0609,29-01-2025,South,Kochi,Electronics,Keyboard,Meera,9,17370,2702.21
+ORD0610,03-04-2025,South,Hyderabad,Electronics,Keyboard,Meera,1,2710,274.43
+ORD0611,16-11-2025,East,Bhubaneswar,Accessories,USB Hub,Sneha,5,4000,673.63
+ORD0612,02-11-2025,East,Bhubaneswar,Office Supplies,Printer Paper,Aarav,9,6120,710.55
+ORD0613,06-08-2025,South,Hyderabad,Electronics,Mouse,Sneha,2,2140,187.5
+ORD0614,19-10-2025,North,Lucknow,Furniture,Office Chair,Rahul,8,63120,9410.95
+ORD0615,16-01-2025,South,Chennai,Office Supplies,Stapler,Arjun,2,940,107.55
+ORD0616,08-02-2025,West,Ahmedabad,Furniture,Filing Cabinet,Diya,7,76440,20479.32
+ORD0617,12-09-2025,South,Bengaluru,Electronics,Keyboard,Arjun,4,12080,2859.26
+ORD0618,01-06-2025,East,Kolkata,Electronics,Monitor,Ananya,6,147720,33150.32
+ORD0619,17-08-2025,South,Kochi,Furniture,Desk,Diya,9,190530,49349.76
+ORD0620,09-07-2025,West,Pune,Electronics,Laptop,Rahul,7,568540,71259.74
+ORD0621,29-07-2025,south,Bengaluru,Office Supplies,Printer Paper,Rahul,2,600,119.94
+ORD0622,29-07-2025,South,Kochi,Accessories,Laptop Bag,Rahul,10,13100,2203.81
+ORD0623,04-07-2025,South,Bengaluru,Office Supplies,Notebook,Vishal,6,720,124.72
+ORD0624,30-05-2025,North,Lucknow,Accessories,Webcam,Aarav,3,8460,1735.4
+ORD0625,28-09-2025,North,Lucknow,Office Supplies,Printer Paper,Diya,10,4900,924.14
+ORD0626,21-10-2025,West,Ahmedabad,Electronics,Keyboard,Vishal,3,8730,787.71
+ORD0627,26-03-2025,South,Chennai,Accessories,Laptop Bag,Rahul,4,12520,2189.58
+ORD0628,23-11-2025,North,Chandigarh,Furniture,Office Chair,Arjun,9,143550,27500.55
+ORD0629,27-07-2025,North,Jaipur,Accessories,Webcam,Diya,5,23550,4009.12
+ORD0630,30-11-2025,East,Ranchi,Furniture,Desk,Meera,1,11210,2682.52
+ORD0631,12-02-2025,North,Delhi,Electronics,Monitor,Arjun,9,188100,20410.98
+ORD0632,21-04-2025,West,Pune,Office Supplies,Pen Set,Ananya,3,900,131.61
+ORD0633,06-01-2025,South,Hyderabad,Electronics,Laptop,Rahul,9,501030,49945.09
+ORD0634,04-12-2025,West,Surat,Electronics,Laptop,Diya,9,558990,50418.09
+ORD0635,22-07-2025,West,Ahmedabad,Electronics,Keyboard,Vishal,2,6640,1364.85
+ORD0636,02-08-2025,East,Patna,Electronics,Monitor,Rahul,8,196000,31333.84
+ORD0637,29-06-2025,North,Jaipur,Electronics,Mouse,Rahul,1,1480,364.85
+ORD0638,29-11-2025,East,Kolkata,Accessories,USB Hub,Meera,3,3120,536.42
+ORD0639,24-11-2025,West,Surat,Accessories,Laptop Bag,Meera,3,7980,1270.42
+ORD0640,31-05-2025,North,Lucknow,Furniture,Desk,Meera,9,187110,30277.58
+ORD0641,09-11-2025,South,Chennai,Furniture,Bookshelf,Aarav,2,18240,3558.96
+ORD0642,19-02-2025,North,Lucknow,Furniture,Desk,Vishal,8,79200,10367.92
+ORD0643,23-10-2025,North,Lucknow,Electronics,Laptop,Diya,9,696060,166531.47
+ORD0644,25-01-2025,West,Mumbai,Furniture,Filing Cabinet,Sneha,5,40450,3728.91
+ORD0645,18-11-2025,South,Kochi,Furniture,Office Chair,Meera,6,55080,4670.19
+ORD0646,10-12-2025,East,Patna,Furniture,Office Chair,,2,15640,3485.89
+ORD0647,09-08-2025,South,Bengaluru,Office Supplies,Printer Paper,Diya,2,520,134.23
+ORD0648,02-12-2025,East,Patna,Office Supplies,Notebook,Aarav,1,240,34.92
+ORD0649,18-12-2025,North,Lucknow,Furniture,Office Chair,Meera,6,72000,14251.01
+ORD0650,29-03-2025,East,Patna,Electronics,Monitor,Sneha,9,198360,24358.4
+ORD0651,28-07-2025,South,Kochi,Office Supplies,Stapler,Diya,9,3420,484.82
+ORD0652,15-09-2025,North,Lucknow,Furniture,Office Chair,Vishal,4,44520,10753.52
+ORD0653,10-07-2025,East,Ranchi,Accessories,Webcam,Ananya,9,27360,7002.81
+ORD0654,21-05-2025,North,Delhi,Electronics,Keyboard,Ananya,10,17100,4306.16
+ORD0655,06-10-2025,West,Pune,Accessories,Headphones,Sneha,2,9840,2126.38
+ORD0656,11-08-2025,West,Surat,Office Supplies,Pen Set,Vishal,10,2200,520.03
+ORD0657,25-12-2025,West,Pune,Electronics,Keyboard,Diya,2,3000,819.13
+ORD0658,02-08-2025,West,Ahmedabad,Furniture,Desk,Arjun,6,65460,9338.08
+ORD0659,05-08-2025,South,Chennai,Furniture,Desk,Vishal,8,153440,37599.29
+ORD0660,01-11-2025,South,Chennai,Accessories,Headphones,Rahul,4,17840,2771.18
+ORD0661,10-07-2025,North,Lucknow,Electronics,Keyboard,Aarav,4,7080,1254.08
+ORD0662,14-05-2025,East,Patna,Accessories,Webcam,Vishal,6,20220,4409.27
+ORD0663,11-10-2025,West,Mumbai,Electronics,Monitor,Meera,10,203900,26244.83
+ORD0664,10-08-2025,East,Bhubaneswar,Electronics,Keyboard,Vishal,5,16950,3670.19
+ORD0665,06-06-2025,East,Patna,Accessories,Laptop Bag,Aarav,7,21000,2233.08
+ORD0666,10-10-2025,West,Surat,Office Supplies,Pen Set,Vishal,6,2160,305.49
+ORD0667,04-03-2025,East,Ranchi,Accessories,Laptop Bag,Diya,10,16500,3131.4
+ORD0668,24-06-2025,West,Mumbai,Electronics,Laptop,Rahul,5,344150,95070.86
+ORD0669,31-05-2025,North,Chandigarh,Furniture,Filing Cabinet,Sneha,1,11580,1631.02
+ORD0670,20-03-2025,West,Pune,Accessories,USB Hub,Ananya,2,1840,379.55
+ORD0671,03-02-2025,North,Lucknow,Accessories,Webcam,Aarav,4,23520,4441.79
+ORD0672,11-07-2025,South,Hyderabad,Furniture,Office Chair,Vishal,6,70080,12090.11
+ORD0673,25-02-2025,South,Bengaluru,Electronics,Keyboard,Aarav,1,1770,301.35
+ORD0674,08-05-2025,South,Hyderabad,Furniture,Office Chair,Diya,5,71800,17522.84
+ORD0675,22-03-2025,South,Kochi,Electronics,Keyboard,Meera,5,14650,3108.14
+ORD0676,16-07-2025,East,Kolkata,Electronics,Mouse,Aarav,9,9090,1764.84
+ORD0677,06-06-2025,East,Bhubaneswar,Electronics,Mouse,Vishal,6,7320,1672.32
+ORD0678,17-09-2025,North,Jaipur,Accessories,USB Hub,Sneha,1,2380,526.25
+ORD0679,07-07-2025,North,Lucknow,Furniture,Filing Cabinet,Sneha,10,116900,11937.91
+ORD0680,18-01-2025,East,Ranchi,Electronics,Monitor,Ananya,8,115760,23723.02
+ORD0681,01-07-2025,South,Kochi,Furniture,Bookshelf,Vishal,1,10710,2702.02
+ORD0682,23-10-2025,North,Jaipur,Furniture,Filing Cabinet,Vishal,8,111280,16040.45
+ORD0683,30-11-2025,South,Bengaluru,Furniture,Desk,Arjun,2,28360,2821.07
+ORD0684,24-11-2025,East,Patna,Furniture,Bookshelf,Ananya,6,35100,5176.06
+ORD0685,12-11-2025,South,Kochi,Electronics,Mouse,Aarav,3,2040,337.89
+ORD0686,31-01-2025,South,Bengaluru,Furniture,Bookshelf,Diya,3,34020,4967.98
+ORD0687,05-10-2025,South,Bengaluru,Electronics,Laptop,Meera,7,451080,50907.7
+ORD0688,07-12-2025,West,Ahmedabad, Electronics ,Mouse,Sneha,2,1240,146.35
+ORD0689,02-03-2025,South,Kochi,Electronics,Laptop,Rahul,5,312050,33639.13
+ORD0690,30-06-2025,South,Bengaluru,Furniture,Office Chair,Vishal,1,14530,3544.23
+ORD0691,10-01-2025,South,Chennai,Accessories,Headphones,Diya,7,22890,4542.39
+ORD0692,27-08-2025,North,Delhi,Furniture,Desk,Meera,9,157590,32953.15
+ORD0693,01-12-2025,South,Bengaluru,Office Supplies,Notebook,Arjun,7,1050,283.67
+ORD0694,24-02-2025,East,Bhubaneswar,Office Supplies,Stapler,Diya,9,1890,418.05
+ORD0695,09-12-2025,East,Ranchi,Accessories,USB Hub,Rahul,10,16100,3760.86
+ORD0696,12-02-2025,West,Mumbai,Accessories,USB Hub,Diya,10,20700,4245.29
+ORD0697,14-08-2025,North,Delhi,Furniture,Filing Cabinet,Diya,7,77630,15823.6
+ORD0698,03-11-2025,West,Mumbai,Furniture,Office Chair,Diya,3,32490,4142.37
+ORD0699,10-05-2025,West,Surat,Furniture,Filing Cabinet,Rahul,1,8900,1055.82
+ORD0700,22-07-2025,South,Bengaluru,Accessories,USB Hub,Diya,6,6840,646.07
+ORD0701,07-04-2025,North,Delhi,Furniture,Office Chair,Ananya,8,83840,9174.83
+ORD0702,30-09-2025,North,Delhi,Accessories,Laptop Bag,Aarav,8,18480,2615.58
+ORD0703,01-06-2025,North,Chandigarh,Furniture,Desk,Arjun,5,93200,15727.9
+ORD0704,06-06-2025,North,Delhi,Electronics,Mouse,Meera,2,1920,230.89
+ORD0705,28-09-2025,South,Bengaluru,Furniture,Filing Cabinet,Rahul,9,97020,13855.31
+ORD0706,04-12-2025,North,Lucknow,Office Supplies,Stapler,Sneha,10,3200,474.96
+ORD0707,15-11-2025,East,Patna,Furniture,Desk,Ananya,1,16200,2691.98
+ORD0708,15-02-2025,west,Mumbai,Accessories,USB Hub,Vishal,4,9920,2660.53
+ORD0709,24-05-2025,West,Surat,Electronics,Monitor,Meera,1,17140,1439.84
+ORD0710,03-06-2025,South,Kochi,Furniture,Desk,Rahul,7,120750,27757.27
+ORD0711,02-01-2025,North,Lucknow,Furniture,Office Chair,Arjun,3,34020,9302.91
+ORD0712,09-10-2025,South,Bengaluru,Electronics,Monitor,Sneha,8,150640,32558.5
+ORD0713,03-12-2025,South,Hyderabad,Electronics,Monitor,Vishal,7,86030,11052.34
+ORD0714,18-11-2025,East,Ranchi,Office Supplies,Stapler,Ananya,3,1200,214.17
+ORD0715,05-10-2025,East,Bhubaneswar,Furniture,Desk,Sneha,6,127080,22804.6
+ORD0716,19-01-2025,North,Chandigarh,Accessories,Webcam,Ananya,8,29040,5072.91
+ORD0717,10-03-2025,South,Chennai,Accessories,Headphones,Ananya,5,25000,2909.09
+ORD0718,29-05-2025,West,Mumbai,Electronics,Keyboard,Ananya,1,1650,302.97
+ORD0719,23-09-2025,East,Bhubaneswar,Accessories,Laptop Bag,Meera,7,20300,5493.67
+ORD0720,11-08-2025,East,Ranchi,Electronics,Monitor,Rahul,10,126900,12725.02
+ORD0721,12-05-2025,South,Hyderabad,Electronics,Monitor,Aarav,10,141600,31485.55
+ORD0723,31-07-2025,West,Ahmedabad,Electronics,Monitor,Arjun,5,94350,21285.59
+ORD0724,29-05-2025,South,Hyderabad,Electronics,Mouse,Meera,6,7260,1669.73
+ORD0725,21-10-2025,North,Jaipur,Accessories,Laptop Bag,Meera,9,18810,2738.3
+ORD0726,30-08-2025,North,Chandigarh,Electronics,Monitor,Rahul,10,239700,21556.77
+ORD0727,08-02-2025,North,Lucknow,Electronics,Mouse,Meera,6,6000,1217.02
+ORD0728,29-06-2025,South,Chennai,Office Supplies,Stapler,Meera,10,1900,226.08
+ORD0729,09-12-2025,South,Bengaluru,Furniture,Bookshelf,Meera,9,94860,8589.46
+ORD0730,14-08-2025,North,Chandigarh,Furniture,Office Chair,Arjun,2,29200,2923.29
+ORD0731,21-06-2025,West,Ahmedabad,Furniture,Desk,Meera,8,140000,28482.15
+ORD0732,13-01-2025,North,Lucknow,Office Supplies,Pen Set,Vishal,10,3600,910.85
+ORD0733,06-11-2025,West,Surat,Accessories,Webcam,Rahul,3,12840,1544.56
+ORD0734,01-07-2025,North,Chandigarh,Accessories,Headphones,Arjun,2,4020,1055.49
+ORD0735,18-04-2025,North,Delhi,Electronics,Mouse,Diya,10,12700,2925.5
+ORD0736,29-03-2025,East,Kolkata,Accessories,Laptop Bag,Diya,5,6900,1095.84
+ORD0737,26-11-2025,South,Chennai,Furniture,Filing Cabinet,Rahul,5,62100,11641.77
+ORD0738,21-12-2025,West,Mumbai,Electronics,Monitor,Ananya,8,183840,48122.93
+ORD0739,09-08-2025,South,Hyderabad,Electronics,Monitor,Vishal,10,181600,48821.67
+ORD0740,08-07-2025,South,Kochi,Electronics,Keyboard,Meera,7,22050,5962.74
+ORD0741,19-12-2025,East,Ranchi,Furniture,Office Chair,Ananya,10,98600,23992.44
+ORD0742,14-08-2025,North,Chandigarh,Furniture,Filing Cabinet,Diya,8,72800,7582.07
+ORD0743,02-02-2025,West,Pune,Furniture,Desk,Arjun,10,137200,22738
+ORD0744,18-09-2025,North,Delhi,Office Supplies,Stapler,Vishal,9,4500,572.03
+ORD0745,08-10-2025,South,Bengaluru,Electronics,Mouse,Sneha,2,3500,312.89
+ORD0746,04-03-2025,South,Bengaluru,Accessories,USB Hub,Rahul,5,9450,1097.44
+ORD0747,02-12-2025,West,Pune,Office Supplies,Stapler,Diya,2,640,146.22
+ORD0748,13-12-2025,North,Delhi,Electronics,Laptop,Rahul,10,600400,62230.07
+ORD0749,28-02-2025,East,Bhubaneswar,Accessories,USB Hub,Sneha,6,4980,1190.88
+ORD0750,17-06-2025,South,Chennai,Electronics,Laptop,Vishal,7,530250,126983.67
+ORD0751,27-01-2025,South,Chennai,Furniture,Filing Cabinet,Vishal,10,97400,19130.73
+ORD0752,30-08-2025,South,Hyderabad,Electronics,Monitor,Diya,6,147420,32111.65
+ORD0753,25-03-2025,South,Kochi,Electronics,Laptop,Arjun,10,675100,165597.25
+ORD0754,14-02-2025,North,Chandigarh,Electronics,Laptop,Rahul,2,127460,31596.14
+ORD0755,09-03-2025,North,Jaipur,Furniture,Filing Cabinet,Arjun,7,85680,7017.93
+ORD0756,10-01-2025,South,Bengaluru,Electronics,Monitor,Arjun,9,161460,18702.36
+ORD0757,30-01-2025,West,Surat,Office Supplies,Printer Paper,Arjun,1,290,39.55
+ORD0758,20-06-2025,North,Delhi,Electronics,Monitor,Meera,4,55000,11064.86
+ORD0759,19-10-2025,North,Chandigarh,Furniture,Office Chair,Rahul,1,13860,2684.49
+ORD0760,07-05-2025,South,Bengaluru,Furniture,Office Chair,Sneha,10,150500,26710.93
+ORD0761,04-10-2025,North,Jaipur,Furniture,Filing Cabinet,Ananya,9,93420,25389.16
+ORD0762,04-10-2025,West,Pune,Accessories,USB Hub,Diya,1,1490,294.31
+ORD0763,19-04-2025,South,Hyderabad,Electronics,Keyboard,Sneha,7,14140,1341.42
+ORD0764,20-07-2025,East,Ranchi,Accessories,USB Hub,Vishal,5,7350,1427.16
+ORD0765,25-11-2025,North,Jaipur,Accessories,Laptop Bag,Sneha,10,14100,3837.3
+ORD0766,03-09-2025,North,Lucknow,Furniture,Desk,Diya,1,18010,2208.54
+ORD0767,23-07-2025,South,Kochi,Accessories,Laptop Bag,Meera,6,9540,1009.76
+ORD0768,30-07-2025,East,Kolkata,Electronics,Keyboard,Aarav,5,7200,1317.84
+ORD0769,09-09-2025,West,Mumbai,Accessories,USB Hub,Ananya,1,1090,282.47
+ORD0770,17-11-2025,North,Chandigarh,Furniture,Office Chair,Sneha,3,34860,5145.21
+ORD0771,27-01-2025,North,Delhi,Furniture,Bookshelf,Diya,7,42000,7653.19
+ORD0772,11-06-2025,West,Ahmedabad,Electronics,Laptop,Meera,8,498560,98027.44
+ORD0773,28-06-2025,South,Bengaluru,Electronics,Keyboard,Vishal,9,18990,2445.89
+ORD0774,23-07-2025,East,Kolkata,Furniture,Desk,Sneha,4,82560,11938.01
+ORD0775,29-03-2025,North,Jaipur,Office Supplies,Pen Set,Vishal,6,840,85.08
+ORD0776,25-12-2025,North,Lucknow,Electronics,Mouse,Sneha,2,3480,283.13
+ORD0777,09-09-2025,South,Bengaluru,Furniture,Filing Cabinet,Aarav,4,55480,8933.48
+ORD0778,13-02-2025,South,Chennai,Office Supplies,Notebook,Diya,10,1600,217.05
+ORD0780,19-08-2025,North,Chandigarh,Furniture,Office Chair,Diya,8,100640,25717.39
+ORD0781,04-10-2025,West,Surat,Electronics,Laptop,Rahul,9,690030,85212.21
+ORD0782,06-11-2025,South,Hyderabad,Accessories,USB Hub,Ananya,9,19440,2734.36
+ORD0783,29-08-2025,south,Hyderabad,Furniture,Filing Cabinet,Ananya,6,40380,8780.5
+ORD0784,22-01-2025,north,Delhi,Accessories,Headphones,Rahul,4,13360,1539.14
+ORD0785,08-02-2025,South,Chennai,Accessories,Laptop Bag,Vishal,8,17840,4673.17
+ORD0786,02-12-2025,North,Delhi,Office Supplies,Stapler,Ananya,10,3400,378.33
+ORD0787,28-12-2025,West,Ahmedabad, Furniture ,Office Chair,Diya,7,81620,9372.53
+ORD0788,20-01-2025,West,Ahmedabad,Electronics,Keyboard,,2,4460,1186.05
+ORD0789,01-04-2025,South,Bengaluru,Furniture,Filing Cabinet,Meera,1,7070,1209.08
+ORD0790,18-02-2025,West,Pune,Accessories,Webcam,Arjun,1,5140,1268.89
+ORD0791,31-08-2025,West,Pune,Accessories,Headphones,Arjun,6,9900,960.83
+ORD0792,06-11-2025,South,Bengaluru,Electronics,Keyboard,Ananya,2,5580,692.29
+ORD0793,19-08-2025,West,Pune,Accessories,Webcam,Arjun,5,26650,5594.13
+ORD0794,16-02-2025,East,Ranchi,Office Supplies,Notebook,Diya,10,1000,131.5
+ORD0795,05-03-2025,South,Bengaluru,Furniture,Filing Cabinet,Rahul,10,108800,19736.31
+ORD0796,11-01-2025,South,Kochi,Electronics,Keyboard,Arjun,3,10470,2489.97
+ORD0797,13-06-2025,North,Jaipur,Electronics,Laptop,Rahul,6,480540,132206.35
+ORD0798,25-03-2025,East,Bhubaneswar,Accessories,USB Hub,Rahul,7,7140,1667.73
+ORD0799,07-07-2025,North,Lucknow,Electronics,Monitor,Diya,10,211200,19223.49
+ORD0800,26-06-2025,West,Ahmedabad,Office Supplies,Stapler,Meera,5,1450,135.16
+ORD0801,26-01-2025,East,Kolkata,Furniture,Office Chair,Sneha,10,137500,30671.36
+ORD0802,17-12-2025,South,Bengaluru,Office Supplies,Stapler,Vishal,5,800,86.35
+ORD0803,24-12-2025,East,Ranchi,Furniture,Office Chair,Meera,6,88920,16024.1
+ORD0804,07-12-2025,East,Patna,Furniture,Office Chair,Rahul,6,71760,7202.96
+ORD0805,28-09-2025,West,Surat,Furniture,Desk,Aarav,9,132210,24513.06
+ORD0806,20-08-2025,West,Pune,Furniture,Filing Cabinet,Vishal,6,77760,12459.45
+ORD0807,06-09-2025,North,Jaipur,Electronics,Monitor,Aarav,5,73200,10639.46
+ORD0808,11-02-2025,West,Surat,Accessories,Headphones,Arjun,8,38480,8786.4
+ORD0809,09-05-2025,North,Chandigarh,Electronics,Monitor,Rahul,9,123210,28565.97
+ORD0810,22-02-2025,North,Jaipur,Electronics,Monitor,Meera,6,97620,19109.24
+ORD0811,31-07-2025,West,Pune,Office Supplies,Notebook,Ananya,5,450,80.75
+ORD0812,07-11-2025,West,Mumbai,Furniture,Office Chair,Meera,9,65700,7443.86
+ORD0813,04-02-2025,North,Jaipur,Office Supplies,Printer Paper,,1,660,54.73
+ORD0814,28-09-2025,East,Ranchi,Accessories,Laptop Bag,Ananya,3,8790,1112.6
+ORD0815,16-03-2025,West,Ahmedabad,Accessories,Webcam,Diya,5,17750,2859.42
+ORD0816,18-02-2025,South,Chennai, Accessories ,Webcam,Vishal,7,33740,8875.58
+ORD0817,27-04-2025,East,Kolkata,Accessories,Webcam,Sneha,7,45710,5696.26
+ORD0818,05-08-2025,East,Ranchi,Furniture,Filing Cabinet,Vishal,6,45060,6629.97
+ORD0819,23-12-2025,South,Chennai,Office Supplies,Stapler,Sneha,8,2400,500.85
+ORD0820,22-01-2025,North,Chandigarh,Electronics,Mouse,Diya,2,3180,333.66
+ORD0821,02-12-2025,North,Chandigarh,Office Supplies,Pen Set,Aarav,6,660,75.53
+ORD0822,28-02-2025,South,Chennai,Accessories,Webcam,Meera,2,7420,1620.2
+ORD0823,03-05-2025,West,Pune,Office Supplies,Pen Set,Rahul,2,740,75.04
+ORD0824,03-12-2025,East,,Furniture,Office Chair,Arjun,7,76090,7278.79
+ORD0825,10-04-2025,North,Chandigarh,Accessories,Headphones,Aarav,10,57900,13171.46
+ORD0826,19-06-2025,East,Bhubaneswar,Accessories,Headphones,Ananya,9,20070,2637.81
+ORD0827,24-04-2025,North,Delhi,Electronics,Monitor,Meera,7,97300,12357.71
+ORD0828,09-11-2025,West,Surat,Electronics,Monitor,Aarav,4,95280,23242.16
+ORD0829,24-08-2025,North,Chandigarh,Furniture,Office Chair,Diya,5,78450,7593.37
+ORD0830,24-04-2025,West,Mumbai,Accessories,Headphones,Meera,1,1780,248.99
+ORD0831,09-03-2025,South,Chennai,Electronics,Laptop,Rahul,10,576500,92174.54
+ORD0832,24-10-2025,South,Kochi,Accessories,USB Hub,Meera,9,19800,1657.38
+ORD0833,26-11-2025,West,Ahmedabad,Furniture,Desk,Sneha,5,60850,10294.44
+ORD0834,24-02-2025,West,Ahmedabad,Furniture,Desk,Meera,7,120960,12768.82
+ORD0835,01-11-2025,South,Chennai,Furniture,Desk,Diya,6,121020,28957.44
+ORD0836,14-04-2025,East,Kolkata,Office Supplies,Pen Set,Sneha,10,2900,321.56
+ORD0837,25-11-2025,North,Chandigarh,Accessories,USB Hub,Vishal,8,12480,3199.81
+ORD0838,09-02-2025,North,Chandigarh,Accessories,Headphones,Rahul,8,24400,5318.18
+ORD0839,17-08-2025,West,Ahmedabad,Furniture,Filing Cabinet,Aarav,7,53200,12197.91
+ORD0840,26-06-2025,West,Ahmedabad,Accessories,USB Hub,Sneha,8,14400,1833.75
+ORD0841,30-08-2025,South,Bengaluru,Office Supplies,Stapler,Diya,7,2660,240.95
+ORD0842,14-05-2025,North,Jaipur,Furniture,Bookshelf,Diya,1,8550,907.45
+ORD0843,04-09-2025,East,Bhubaneswar,Electronics,Monitor,Aarav,8,156960,31980.51
+ORD0844,05-10-2025,North,Jaipur,Accessories,Webcam,Rahul,10,43200,8061.6
+ORD0845,02-07-2025,East,Ranchi,Furniture,Desk,Arjun,5,105450,17860.58
+ORD0846,18-08-2025,North,Lucknow,Furniture,Office Chair,Rahul,3,46020,12265.27
+ORD0847,13-04-2025,South,Bengaluru,Accessories,Webcam,Diya,1,3790,845.09
+ORD0848,02-04-2025,South,Hyderabad,Office Supplies,Pen Set,Rahul,4,760,178.88
+ORD0849,19-05-2025,West,Pune,Electronics,Laptop,Sneha,8,519440,82008.13
+ORD0850,26-11-2025,West,Pune,Accessories,Laptop Bag,Ananya,10,18500,4902.74
+ORD0851,20-08-2025,North,Chandigarh,Electronics,Monitor,Rahul,2,31000,6697.55
+ORD0852,12-12-2025,North,Lucknow,Office Supplies,Stapler,Meera,1,370,38.6
+ORD0853,13-02-2025,East,Bhubaneswar,Office Supplies,Printer Paper,Vishal,10,3000,323.58
+ORD0854,23-07-2025,South,Kochi,Office Supplies,Pen Set,Vishal,4,520,64.02
+ORD0855,13-12-2025,North,Jaipur,Accessories,Webcam,Rahul,5,13700,3705.19
+ORD0856,31-01-2025,North,Chandigarh,Accessories,USB Hub,Sneha,5,9500,2627.43
+ORD0857,27-02-2025,South,Kochi,Electronics,Laptop,Arjun,2,110860,23634.18
+ORD0858,01-05-2025,North,Delhi,Accessories,Laptop Bag,Aarav,6,14100,3009.88
+ORD0859,17-02-2025,West,Pune,Electronics,Keyboard,Rahul,3,8070,2033.54
+ORD0860,24-06-2025,North,Lucknow,Office Supplies,Notebook,Aarav,6,540,71.95
+ORD0861,04-08-2025,North,Chandigarh,Accessories,USB Hub,Ananya,8,9200,2122.4
+ORD0862,13-09-2025,South,Hyderabad,Accessories,Laptop Bag,Meera,10,21600,5426.58
+ORD0863,18-03-2025,North,Chandigarh,Electronics,Mouse,Diya,2,1500,124.78
+ORD0864,26-11-2025,East,Ranchi,Office Supplies,Stapler,Aarav,5,900,114.42
+ORD0865,29-01-2025,East,Kolkata,Furniture,Filing Cabinet,Ananya,7,75250,12454.5
+ORD0866,05-07-2025,West,Pune,Furniture,Office Chair,Rahul,1,14330,2506.44
+ORD0867,16-10-2025,South,Hyderabad,Furniture,Office Chair,Meera,2,22880,4074.07
+ORD0868,30-04-2025,East,Bhubaneswar,Furniture,Filing Cabinet,Meera,1,9940,2619.73
+ORD0869,06-08-2025,South,Hyderabad,Furniture,Desk,Ananya,5,60500,6125.82
+ORD0870,12-01-2025,North,Jaipur,Electronics,Mouse,Ananya,3,4290,810.05
+ORD0871,02-06-2025,South,Kochi,Accessories,Laptop Bag,Rahul,9,16560,2972.57
+ORD0872,14-09-2025,North,Chandigarh,Office Supplies,Notebook,Vishal,6,900,123.5
+ORD0873,18-07-2025,East,Kolkata,Office Supplies,Pen Set,Meera,9,2160,258.42
+ORD0874,20-08-2025,South,Bengaluru,Furniture,Bookshelf,Meera,10,113400,15139.51
+ORD0875,04-12-2025,North,Jaipur,Electronics,Laptop,Sneha,9,652500,94160.06
+ORD0876,27-03-2025,North,Delhi,Office Supplies,Stapler,Diya,8,2480,329.86
+ORD0877,28-03-2025,North,Delhi,Electronics,Keyboard,Sneha,1,3500,830.71
+ORD0878,10-05-2025,North,Lucknow,Electronics,Laptop,Sneha,2,122040,14522.68
+ORD0879,13-07-2025,West,Surat,Furniture,Desk,Sneha,10,104600,19515.16
+ORD0880,10-07-2025,North,Delhi,Electronics,Monitor,Diya,2,28380,2426.32
+ORD0881,20-06-2025,West,Ahmedabad,Electronics,Monitor,Diya,7,129990,15673.5
+ORD0882,17-09-2025,East,Ranchi,Accessories,Laptop Bag,Arjun,2,6640,1500.54
+ORD0883,31-08-2025,North,Chandigarh,Furniture,Bookshelf,Aarav,5,44850,4863.37
+ORD0884,25-08-2025,South,Kochi,Accessories,Webcam,Sneha,3,19290,4947.53
+ORD0885,10-12-2025,South,Chennai,Furniture,Office Chair,Meera,1,11490,955.27
+ORD0886,22-07-2025,North,Jaipur,Electronics,Mouse,Vishal,2,2740,767.12
+ORD0887,11-06-2025,West,Surat,Electronics,Mouse,Vishal,8,5680,1253.33
+ORD0888,07-10-2025,South,,Electronics,Laptop,Sneha,2,165600,23699.13
+ORD0889,20-12-2025,West,Pune,Electronics,Mouse,Aarav,4,3560,835.06
+ORD0890,02-04-2025,North,Lucknow,Furniture,Desk,Ananya,2,21940,3341.93
+ORD0891,30-12-2025,East,Patna,Electronics,Monitor,Diya,6,85740,23766
+ORD0892,28-08-2025,South,Chennai,Furniture,Office Chair,Rahul,10,119900,32902.46
+ORD0893,27-02-2025,South,Hyderabad,Accessories,USB Hub,Diya,7,13510,1337.08
+ORD0894,08-10-2025,South,Chennai,Office Supplies,Stapler,Sneha,9,1980,443.56
+ORD0895,11-10-2025,South,Chennai,Electronics,Keyboard,Vishal,4,4960,942.28
+ORD0896,15-09-2025,west,Ahmedabad,Accessories,Laptop Bag,Aarav,6,8880,988.54
+ORD0897,15-12-2025,North,Jaipur,Electronics,Mouse,Diya,2,3360,892.67
+ORD0898,07-05-2025,South,Bengaluru,Accessories,Laptop Bag,Sneha,1,1790,445.24
+ORD0899,16-07-2025,East,Patna,Furniture,Office Chair,Ananya,1,13420,2266.48
+ORD0900,06-11-2025,North,Chandigarh,Accessories,Webcam,Vishal,7,24570,3879.28
+ORD0901,19-05-2025,East,Kolkata,Electronics,Monitor,Meera,8,104640,16150.7
+ORD0902,14-12-2025,West,Ahmedabad,Furniture,Office Chair,Rahul,8,67760,11426.06
+ORD0903,09-01-2025,South,Hyderabad,Office Supplies,Pen Set,Arjun,4,840,189.57
+ORD0904,25-04-2025,South,Kochi,Office Supplies,Printer Paper,Ananya,5,1950,167.43
+ORD0905,14-07-2025,South,Kochi,Electronics,Keyboard,Aarav,10,13900,2970.91
+ORD0906,06-08-2025,West,Pune,Electronics,Laptop,Arjun,6,506220,67555.94
+ORD0907,24-12-2025,North,Chandigarh,Electronics,Mouse,Sneha,8,12080,1220.61
+ORD0909,20-08-2025,North,Chandigarh,Electronics,Keyboard,Diya,10,25100,4250.85
+ORD0910,10-05-2025,East,Bhubaneswar,Accessories,USB Hub,Aarav,9,10440,1807.64
+ORD0911,19-06-2025,South,Kochi,Electronics,Mouse,Sneha,8,8240,1489.33
+ORD0912,19-04-2025,West,Mumbai,Electronics,Mouse,Arjun,9,15210,1336.71
+ORD0913,23-11-2025,East,Ranchi,Electronics,Monitor,Vishal,9,178290,37283.86
+ORD0914,21-02-2025,West,Ahmedabad,Accessories,USB Hub,Ananya,2,2560,423.32
+ORD0915,05-03-2025,West,Pune,Electronics,Mouse,Diya,8,7440,1250.82
+ORD0916,15-06-2025,East,Kolkata,Furniture,Filing Cabinet,Ananya,3,19440,3587.49
+ORD0917,25-06-2025,South,Kochi,Accessories,Webcam,Aarav,7,21280,3388.01
+ORD0918,12-06-2025,South,Kochi,Office Supplies,Pen Set,Sneha,10,2500,643.72
+ORD0919,12-12-2025,South,Hyderabad,Furniture,Desk,Meera,8,147920,35039.46
+ORD0920,13-05-2025,North,Lucknow,Accessories,Laptop Bag,Rahul,5,11650,2736.94
+ORD0921,03-10-2025,South,Bengaluru,Electronics,Mouse,Rahul,6,8700,732.6
+ORD0922,23-02-2025,North,Lucknow,Electronics,Monitor,Rahul,8,196720,32694.39
+ORD0923,28-04-2025,West,Pune,Accessories,Headphones,Vishal,7,11550,3018.37
+ORD0924,06-12-2025,West,Ahmedabad,Electronics,Mouse,Rahul,1,1020,275.03
+ORD0925,09-06-2025,West,Mumbai,Furniture,Bookshelf,Vishal,1,6830,1593.24
+ORD0926,20-08-2025,East,Bhubaneswar,Office Supplies,Printer Paper,Aarav,2,1140,263.06
+ORD0927,30-10-2025,South,Hyderabad,Electronics,Keyboard,Rahul,5,13250,2709.82
+ORD0928,25-08-2025,North,Chandigarh,Electronics,Mouse,Aarav,7,7420,836.49
+ORD0929,25-01-2025,South,Bengaluru,Electronics,Laptop,Vishal,5,419900,108444.54
+ORD0930,25-11-2025,North,Jaipur,Office Supplies,Notebook,Rahul,7,1260,220.36
+ORD0931,10-12-2025,North,Lucknow,Electronics,Mouse,Arjun,7,11900,1782.31
+ORD0932,16-03-2025,West,Surat,Electronics,Keyboard,Aarav,2,4740,577.73
+ORD0933,04-05-2025,West,Surat,Electronics,Monitor,Aarav,7,171360,15993.37
+ORD0934,12-03-2025,East,Bhubaneswar,Furniture,Office Chair,Diya,8,95920,13929.62
+ORD0935,22-11-2025,East,Patna,Office Supplies,Printer Paper,Diya,2,560,112.78
+ORD0936,25-04-2025,East,Kolkata,Electronics,Monitor,Aarav,9,165870,36370.73
+ORD0937,14-07-2025,North,Jaipur,Furniture,Office Chair,Sneha,5,49300,9718.55
+ORD0938,25-05-2025,West,Pune,Electronics,Laptop,Arjun,4,226360,61351.49
+ORD0939,24-07-2025,South,Kochi,Furniture,Desk,Arjun,4,44040,10734.72
+ORD0940,03-12-2025,West,Ahmedabad,Furniture,Bookshelf,Sneha,1,8850,846.96
+ORD0941,02-10-2025,North,Chandigarh,Accessories,Laptop Bag,Aarav,8,14560,2821.5
+ORD0942,06-08-2025,East,Patna,Accessories,Webcam,Aarav,1,5350,931.65
+ORD0943,17-02-2025,North,Delhi,Furniture,Filing Cabinet,Meera,3,34680,8700.52
+ORD0944,09-12-2025,East,Ranchi,Electronics,Laptop,Aarav,8,656480,122562.22
+ORD0945,12-02-2025,South,Chennai,Furniture,Desk,Sneha,6,63120,16406.16
+ORD0946,27-12-2025,North,Lucknow,Office Supplies,Printer Paper,Meera,1,280,28.1
+ORD0947,15-08-2025,North,Delhi,Furniture,Filing Cabinet,Meera,6,70800,11418.15
+ORD0948,19-05-2025,South,Hyderabad,Accessories,Webcam,Vishal,10,60400,13811
+ORD0949,14-10-2025,East,Patna,Office Supplies,Notebook,Ananya,8,1920,283.39
+ORD0950,19-11-2025,West,Mumbai,Furniture,Desk,Meera,3,56490,11320.39
+ORD0951,12-03-2025,North,Lucknow,Furniture,Filing Cabinet,Diya,6,70800,15373.69
+ORD0952,23-11-2025,North,Jaipur,Electronics,Mouse,Diya,4,4440,726.36
+ORD0953,28-05-2025,South,Bengaluru,Office Supplies,Printer Paper,Arjun,1,510,123.25
+ORD0954,19-12-2025,West,Mumbai,Office Supplies,Pen Set,Meera,4,1520,167.8
+ORD0955,24-07-2025,West,Surat,Electronics,Mouse,Ananya,7,11200,2819.59
+ORD0956,26-10-2025,South,Bengaluru,Electronics,Monitor,Rahul,1,20520,4729.23
+ORD0957,23-07-2025,South,Kochi,Electronics,Keyboard,Rahul,3,5640,533.25
+ORD0958,02-05-2025,West,Pune,Electronics,Monitor,Arjun,3,64890,9848.6
+ORD0959,18-02-2025,South,Kochi,Furniture,Bookshelf,Meera,9,45270,7301.2
+ORD0960,30-05-2025,West,Surat,Furniture,Filing Cabinet,Ananya,4,31280,5619.13
+ORD0961,06-02-2025,North,Jaipur,Accessories,Headphones,Ananya,7,15330,2663.13
+ORD0962,10-06-2025,East,Bhubaneswar,Furniture,Office Chair,Arjun,6,73080,10777.24
+ORD0963,06-02-2025,East,Patna,Furniture,Desk,Sneha,10,91400,13611.23
+ORD0964,20-07-2025,West,Mumbai,Electronics,Laptop,Diya,2,124280,13492.98
+ORD0965,28-09-2025,West,Mumbai,Accessories,Webcam,Vishal,5,34850,5812.2
+ORD0966,24-08-2025,East,Kolkata,Electronics,Monitor,Vishal,7,131180,12762.7
+ORD0967,11-03-2025,South,Kochi,Electronics,Monitor,Sneha,1,24990,4988.94
+ORD0968,08-01-2025,North,Jaipur,Office Supplies,Printer Paper,Vishal,4,2000,252.92
+ORD0969,14-04-2025,South,Hyderabad,Furniture,Filing Cabinet,Rahul,6,66540,13353.3
+ORD0970,04-10-2025,North,Delhi,Furniture,Desk,Vishal,7,116550,17599.41
+ORD0971,02-02-2025,South,Hyderabad,Electronics,Mouse,Meera,9,14850,3983.41
+ORD0972,29-08-2025,West,Mumbai,Electronics,Mouse,Vishal,1,1080,235.09
+ORD0973,11-10-2025,South,Chennai,Electronics,Keyboard,Rahul,2,3080,281.57
+ORD0974,24-07-2025,North,Lucknow,Furniture,Filing Cabinet,Arjun,9,111600,18443.42
+ORD0975,20-10-2025,South,Kochi,Electronics,Keyboard,Diya,4,4920,1188.22
+ORD0976,17-10-2025,North,Chandigarh,Accessories,Headphones,Diya,6,25140,4435.83
+ORD0977,23-07-2025,East,Bhubaneswar,Office Supplies,Notebook,Ananya,2,440,80.75
+ORD0978,24-04-2025,East,Ranchi,Accessories,Headphones,Arjun,8,25920,6921.46
+ORD0979,27-06-2025,South,Bengaluru,Office Supplies,Printer Paper,Aarav,4,1520,399.68
+ORD0980,22-11-2025,North,Jaipur,Furniture,Desk,Arjun,10,115200,16355.3
+ORD0981,27-11-2025,North,Jaipur,Furniture,Bookshelf,Vishal,3,34080,2858.64
+ORD0982,08-06-2025,West,Mumbai,Accessories,Laptop Bag,Rahul,8,16400,4293.54
+ORD0983,05-06-2025,North,Delhi,Electronics,Keyboard,Aarav,2,4200,593.37
+ORD0984,22-04-2025,South,Kochi,Electronics,Laptop,Aarav,2,130180,32699.27
+ORD0985,12-05-2025,North,Chandigarh,Furniture,Desk,Diya,9,112050,9183.16
+ORD0986,27-11-2025,South,Bengaluru,Electronics,Monitor,Diya,1,14690,1614.14
+ORD0987,10-11-2025,South,Chennai,Furniture,Filing Cabinet,Vishal,2,18140,3204.98
+ORD0988,11-08-2025,North,Jaipur,Electronics,Monitor,Ananya,3,54780,13791.87
+ORD0989,14-06-2025,West,Surat,Electronics,Laptop,Meera,3,189660,29479.95
+ORD0990,21-06-2025,North,,Electronics,Keyboard,Rahul,4,8280,1290.63
+ORD0991,20-11-2025,West,Ahmedabad,Accessories,Laptop Bag,Sneha,5,6550,1638.17
+ORD0992,08-02-2025,South,Kochi,Furniture,Filing Cabinet,Arjun,10,82500,11889.29
+ORD0993,23-09-2025,South,Chennai,Electronics,Laptop,Diya,10,692600,134272.23
+ORD0994,01-06-2025,West,Mumbai,Accessories,Headphones,Aarav,4,15680,1481.41
+ORD0995,21-09-2025,North,Delhi,Office Supplies,Pen Set,Rahul,2,220,28.29
+ORD0996,18-02-2025,North,Delhi,Accessories,Laptop Bag,Meera,5,13350,1849.81
+ORD0997,28-10-2025,South,Kochi,Accessories,Laptop Bag,Aarav,7,18760,4662.06
+ORD0998,03-09-2025,West,Ahmedabad,Electronics,Monitor,Aarav,6,118920,24797.86
+ORD0999,30-05-2025,South,Kochi,Office Supplies,Printer Paper,Diya,8,3280,287.86
+ORD1000,11-12-2025,South,Hyderabad,Furniture,Office Chair,Arjun,7,102060,26074.44
+ORD0779,20-02-2025,West,Pune,Accessories,Webcam,Diya,3,10650,1136.95
+ORD0335,07-06-2025,South,Bengaluru,Accessories,Webcam,Vishal,9,50490,10465.58
+ORD0272,10-01-2025,North,Delhi,Accessories,Laptop Bag,Aarav,10,14300,3024.62
+ORD0803,24-12-2025,East,Ranchi,Furniture,Office Chair,Meera,6,88920,16024.1
+ORD0217,21-01-2025,West,Surat,Furniture,Bookshelf,Sneha,6,62100,14244.2
